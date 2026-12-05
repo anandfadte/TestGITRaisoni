@@ -1,0 +1,1454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>5-Part Prompt Basics — Raisoni Pune - AI Academic Workbench 2026</title>
+<style id="tailwindcss-compiled">*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}html{scroll-behavior:smooth}body{background-color:#f8fafc;background-image:radial-gradient(at 100% 0,rgba(29,78,216,.08) 0,transparent 50%),radial-gradient(at 0 10%,rgba(79,70,229,.05) 0,transparent 45%);color:#0f172a;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif}:focus-visible{outline:2px solid #1d4ed8;outline-offset:2px}.container{width:100%}@media (min-width:640px){.container{max-width:640px}}@media (min-width:768px){.container{max-width:768px}}@media (min-width:1024px){.container{max-width:1024px}}@media (min-width:1280px){.container{max-width:1280px}}@media (min-width:1536px){.container{max-width:1536px}}.site-header{transition:box-shadow .2s ease-out}.site-header.header-scrolled{box-shadow:0 6px 20px -4px rgba(15,23,42,.08),0 2px 6px -2px rgba(15,23,42,.04)}.offline-dot{display:inline-block;width:6px;height:6px;border-radius:9999px;background-color:#1d4ed8;animation:offlineOpacityPulse 2.8s ease-in-out infinite}.scroll-progress-track{position:absolute;left:0;right:0;bottom:0;height:2px;pointer-events:none;overflow:hidden}#scroll-progress-bar{width:100%;height:100%;background:linear-gradient(90deg,rgba(29,78,216,.65),rgba(79,70,229,.65));transform-origin:left center;transform:scaleX(0);will-change:transform}#tab-indicator{left:0;top:0;transition:transform .3s ease-out,opacity .2s ease-out}.tab-panel{display:none}.tab-panel.active{display:block}.tab-panel.tab-entering{display:block;animation:tabFadeIn .3s ease-out both}.tab-panel.tab-leaving{display:block;animation:tabFadeOut .2s ease-out both;pointer-events:none}.nav-tab{position:relative;z-index:10;display:inline-flex;cursor:pointer;-webkit-user-select:none;-moz-user-select:none;user-select:none;align-items:center;gap:.5rem;white-space:nowrap;border-radius:.75rem;padding:.5rem .875rem;font-size:.75rem;line-height:1rem;font-weight:600;--tw-text-opacity:1;color:rgb(71 85 105/var(--tw-text-opacity,1))}@media (min-width:640px){.nav-tab{font-size:.875rem;line-height:1.25rem}}.nav-tab{transition:color .2s ease-out,transform .2s ease-out}.nav-tab:hover{--tw-text-opacity:1;color:rgb(29 78 216/var(--tw-text-opacity,1))}.nav-tab.active{color:rgb(255 255 255/var(--tw-text-opacity,1))}.nav-tab .tab-num,.nav-tab.active{--tw-text-opacity:1}.nav-tab .tab-num{display:inline-flex;height:1.25rem;width:1.25rem;align-items:center;justify-content:center;border-radius:.375rem;background-color:rgba(226,232,240,.8);font-size:11px;font-weight:700;color:rgb(51 65 85/var(--tw-text-opacity,1));transition:background-color .2s ease-out,color .2s ease-out}.nav-tab.active .tab-num{background-color:hsla(0,0%,100%,.2);--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.hero-entrance.motion-pending{opacity:0;transform:translate3d(0,10px,0)}.hero-entrance.motion-run{animation:fadeUp10 .3s ease-out both}.gr-section.motion-pending{opacity:0;transform:translate3d(0,10px,0)}.gr-section.motion-run{animation:fadeUp10 .3s ease-out both}.gr-card{transition:transform .2s ease-out,border-color .2s ease-out,background-color .2s ease-out,opacity .3s ease-out}.gr-card.motion-pending{opacity:0;transform:translate3d(0,10px,0)}.gr-card.motion-run{animation:fadeUp10 .3s ease-out both}.gr-card:hover{transform:translate3d(0,-2px,0);border-color:#93c5fd;will-change:transform}.gr-card .gr-icon{transition:transform .2s ease-out}.gr-card:hover .gr-icon{transform:scale(1.05)}#anatomy-strip{position:relative}#anatomy-dot{position:absolute;left:0;top:0;width:8px;height:8px;border-radius:9999px;background:#1d4ed8;box-shadow:0 0 0 3px rgba(29,78,216,.16);pointer-events:none;z-index:10;opacity:0;transition:transform .45s ease-in-out,opacity .2s ease-out}#anatomy-dot.dot-visible{opacity:1}.anatomy-btn{transition:transform .2s ease-out,border-color .2s ease-out,background-color .2s ease-out,box-shadow .2s ease-out}.anatomy-btn:hover{transform:translate3d(0,-2px,0);will-change:transform}.info-card{transition:transform .2s ease-out,box-shadow .2s ease-out,opacity .3s ease-out}.info-card.motion-pending{opacity:0;transform:translate3d(0,12px,0)}.info-card.motion-run{animation:fadeUp12 .3s ease-out both}.info-card:hover{transform:translate3d(0,-3px,0);box-shadow:0 10px 24px -6px rgba(15,23,42,.08),0 4px 10px -2px rgba(29,78,216,.06);will-change:transform}.info-card.is-pressed{transform:scale(.98)!important;transition:transform .12s ease-out!important}.btn-download-primary{position:relative;overflow:hidden;transition:transform .2s ease-out,box-shadow .2s ease-out,background-color .2s ease-out}.btn-download-primary:hover{transform:translate3d(0,-1px,0);will-change:transform}.btn-download-primary:after{content:"";position:absolute;inset:0;width:55%;background:linear-gradient(90deg,transparent,hsla(0,0%,100%,.48),transparent);opacity:0;transform:translate3d(-130%,0,0) skewX(-18deg);pointer-events:none}.btn-download-primary.is-shimmering:after{animation:btnShimmerSweep .45s ease-out forwards}.btn-download-primary.is-checked{background-image:none!important;background-color:#15803d!important;border-color:#15803d!important}.btn-secondary{transition:transform .2s ease-out,border-color .2s ease-out,background-color .2s ease-out}.btn-secondary:hover{transform:translate3d(0,-1px,0);border-color:#93c5fd;will-change:transform}.drawer-body{display:none}.drawer-body.open{display:block;animation:tabFadeIn .25s ease-out both}.toast{pointer-events:none;position:fixed;bottom:1.25rem;right:1.25rem;z-index:50;--tw-translate-y:0.5rem;border-radius:.75rem;border-width:1px;border-color:rgba(51,65,85,.8);--tw-bg-opacity:1;background-color:rgb(15 23 42/var(--tw-bg-opacity,1));padding:.625rem 1rem;font-size:.875rem;line-height:1.25rem;font-weight:600;--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1));opacity:0;--tw-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color),0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow);transition:opacity .2s ease-out,transform .2s ease-out}.toast,.toast.show{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.toast.show{--tw-translate-y:0px;opacity:1}details.answer-box[open]>p{animation:tabFadeIn .22s ease-out both}.pointer-events-none{pointer-events:none}.collapse{visibility:collapse}.static{position:static}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-y-0{top:0;bottom:0}.left-0{left:0}.top-0{top:0}.isolate{isolation:isolate}.z-50{z-index:50}.m-0{margin:0}.mx-auto{margin-left:auto;margin-right:auto}.my-0\.5{margin-top:.125rem;margin-bottom:.125rem}.my-3{margin-top:.75rem;margin-bottom:.75rem}.mb-0{margin-bottom:0}.mb-0\.5{margin-bottom:.125rem}.mb-1{margin-bottom:.25rem}.mb-1\.5{margin-bottom:.375rem}.mb-2{margin-bottom:.5rem}.mb-2\.5{margin-bottom:.625rem}.mb-3{margin-bottom:.75rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mb-6{margin-bottom:1.5rem}.mt-0{margin-top:0}.mt-1{margin-top:.25rem}.mt-1\.5{margin-top:.375rem}.mt-2{margin-top:.5rem}.mt-2\.5{margin-top:.625rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.hidden{display:none}.h-2\.5{height:.625rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-9{height:2.25rem}.h-full{height:100%}.min-h-\[230px\]{min-height:230px}.min-h-\[70px\]{min-height:70px}.min-h-screen{min-height:100vh}.w-1\.5{width:.375rem}.w-2\.5{width:.625rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-9{width:2.25rem}.w-full{width:100%}.min-w-\[160px\]{min-width:160px}.min-w-\[200px\]{min-width:200px}.min-w-\[300px\]{min-width:300px}.max-w-2xl{max-width:42rem}.max-w-6xl{max-width:72rem}.max-w-7xl{max-width:80rem}.max-w-\[260px\]{max-width:260px}.max-w-full{max-width:100%}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.border-collapse{border-collapse:collapse}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes fadeSlide{0%{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}.animate-fadeSlide{animation:fadeSlide .25s ease-out both}@keyframes ping{75%,to{transform:scale(2);opacity:0}}.animate-ping{animation:ping 1s cubic-bezier(0,0,.2,1) infinite}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(.4,0,.6,1) infinite}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;-moz-user-select:none;user-select:none}.resize{resize:both}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.gap-6{gap:1.5rem}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-3\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.875rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.875rem*var(--tw-space-y-reverse))}.self-start{align-self:flex-start}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.whitespace-nowrap{white-space:nowrap}.whitespace-pre-wrap{white-space:pre-wrap}.break-words{overflow-wrap:break-word}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-xl{border-radius:.75rem}.rounded-r-xl{border-top-right-radius:.75rem;border-bottom-right-radius:.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-l-4{border-left-width:4px}.border-r{border-right-width:1px}.border-t{border-top-width:1px}.border-t-4{border-top-width:4px}.border-dashed{border-style:dashed}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138/var(--tw-border-opacity,1))}.border-blue-200{--tw-border-opacity:1;border-color:rgb(191 219 254/var(--tw-border-opacity,1))}.border-blue-200\/80{border-color:rgba(191,219,254,.8)}.border-blue-500{--tw-border-opacity:1;border-color:rgb(59 130 246/var(--tw-border-opacity,1))}.border-blue-600{--tw-border-opacity:1;border-color:rgb(37 99 235/var(--tw-border-opacity,1))}.border-blue-700{--tw-border-opacity:1;border-color:rgb(29 78 216/var(--tw-border-opacity,1))}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208/var(--tw-border-opacity,1))}.border-indigo-200{--tw-border-opacity:1;border-color:rgb(199 210 254/var(--tw-border-opacity,1))}.border-red-200{--tw-border-opacity:1;border-color:rgb(254 202 202/var(--tw-border-opacity,1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240/var(--tw-border-opacity,1))}.border-slate-200\/80{border-color:rgba(226,232,240,.8)}.border-slate-200\/90{border-color:rgba(226,232,240,.9)}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225/var(--tw-border-opacity,1))}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59/var(--tw-border-opacity,1))}.border-t-amber-500{--tw-border-opacity:1;border-top-color:rgb(245 158 11/var(--tw-border-opacity,1))}.border-t-blue-600{--tw-border-opacity:1;border-top-color:rgb(37 99 235/var(--tw-border-opacity,1))}.border-t-emerald-600{--tw-border-opacity:1;border-top-color:rgb(5 150 105/var(--tw-border-opacity,1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235/var(--tw-bg-opacity,1))}.bg-amber-50\/80{background-color:rgba(255,251,235,.8)}.bg-blue-100\/80{background-color:rgba(219,234,254,.8)}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255/var(--tw-bg-opacity,1))}.bg-blue-50\/70{background-color:rgba(239,246,255,.7)}.bg-blue-50\/90{background-color:rgba(239,246,255,.9)}.bg-blue-500{--tw-bg-opacity:1;background-color:rgb(59 130 246/var(--tw-bg-opacity,1))}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235/var(--tw-bg-opacity,1))}.bg-blue-700{--tw-bg-opacity:1;background-color:rgb(29 78 216/var(--tw-bg-opacity,1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245/var(--tw-bg-opacity,1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105/var(--tw-bg-opacity,1))}.bg-indigo-50{--tw-bg-opacity:1;background-color:rgb(238 242 255/var(--tw-bg-opacity,1))}.bg-red-50{--tw-bg-opacity:1;background-color:rgb(254 242 242/var(--tw-bg-opacity,1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.bg-slate-100\/90{background-color:rgba(241,245,249,.9)}.bg-slate-200{--tw-bg-opacity:1;background-color:rgb(226 232 240/var(--tw-bg-opacity,1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.bg-slate-50\/60{background-color:rgba(248,250,252,.6)}.bg-slate-50\/80{background-color:rgba(248,250,252,.8)}.bg-slate-50\/90{background-color:rgba(248,250,252,.9)}.bg-slate-700{--tw-bg-opacity:1;background-color:rgb(51 65 85/var(--tw-bg-opacity,1))}.bg-slate-800\/90{background-color:rgba(30,41,59,.9)}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42/var(--tw-bg-opacity,1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-white\/80{background-color:hsla(0,0%,100%,.8)}.bg-white\/90{background-color:hsla(0,0%,100%,.9)}.bg-gradient-to-b{background-image:linear-gradient(to bottom,var(--tw-gradient-stops))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right,var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right,var(--tw-gradient-stops))}.from-blue-600{--tw-gradient-from:#2563eb var(--tw-gradient-from-position);--tw-gradient-to:rgba(37,99,235,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-blue-700{--tw-gradient-from:#1d4ed8 var(--tw-gradient-from-position);--tw-gradient-to:rgba(29,78,216,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-white{--tw-gradient-from:#fff var(--tw-gradient-from-position);--tw-gradient-to:hsla(0,0%,100%,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.via-blue-50\/70{--tw-gradient-to:rgba(239,246,255,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),rgba(239,246,255,.7) var(--tw-gradient-via-position),var(--tw-gradient-to)}.to-indigo-50\/70{--tw-gradient-to:rgba(238,242,255,.7) var(--tw-gradient-to-position)}.to-indigo-600{--tw-gradient-to:#4f46e5 var(--tw-gradient-to-position)}.p-1\.5{padding:.375rem}.p-2\.5{padding:.625rem}.p-3{padding:.75rem}.p-3\.5{padding:.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-1{padding-left:.25rem;padding-right:.25rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.pb-16{padding-bottom:4rem}.pl-2{padding-left:.5rem}.pt-4{padding-top:1rem}.text-left{text-align:left}.align-top{vertical-align:top}.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.tracking-tight{letter-spacing:-.025em}.tracking-wide{letter-spacing:.025em}.tracking-wider{letter-spacing:.05em}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9/var(--tw-text-opacity,1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14/var(--tw-text-opacity,1))}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15/var(--tw-text-opacity,1))}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235/var(--tw-text-opacity,1))}.text-blue-700{--tw-text-opacity:1;color:rgb(29 78 216/var(--tw-text-opacity,1))}.text-blue-800{--tw-text-opacity:1;color:rgb(30 64 175/var(--tw-text-opacity,1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87/var(--tw-text-opacity,1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70/var(--tw-text-opacity,1))}.text-indigo-700{--tw-text-opacity:1;color:rgb(67 56 202/var(--tw-text-opacity,1))}.text-red-700{--tw-text-opacity:1;color:rgb(185 28 28/var(--tw-text-opacity,1))}.text-slate-100{--tw-text-opacity:1;color:rgb(241 245 249/var(--tw-text-opacity,1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225/var(--tw-text-opacity,1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105/var(--tw-text-opacity,1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85/var(--tw-text-opacity,1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59/var(--tw-text-opacity,1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.accent-amber-600{accent-color:#d97706}.accent-blue-700{accent-color:#1d4ed8}.opacity-75{opacity:.75}.shadow{--tw-shadow:0 1px 3px 0 rgba(0,0,0,.1),0 1px 2px -1px rgba(0,0,0,.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color),0 1px 2px -1px var(--tw-shadow-color)}.shadow,.shadow-inner{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgba(0,0,0,.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color)}.shadow-lg,.shadow-md{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color),0 2px 4px -2px var(--tw-shadow-color)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-blue-700\/20{--tw-shadow-color:rgba(29,78,216,.2);--tw-shadow:var(--tw-shadow-colored)}.shadow-blue-700\/25{--tw-shadow-color:rgba(29,78,216,.25);--tw-shadow:var(--tw-shadow-colored)}.outline{outline-style:solid}.ring-2{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.ring-blue-600\/20{--tw-ring-color:rgba(37,99,235,.2)}.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-xl{--tw-backdrop-blur:blur(24px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1)}.duration-150,.transition-colors{transition-duration:.15s}.duration-200{transition-duration:.2s}.duration-500{transition-duration:.5s}@keyframes fadeUp10{0%{opacity:0;transform:translate3d(0,10px,0)}to{opacity:1;transform:translateZ(0)}}@keyframes fadeUp12{0%{opacity:0;transform:translate3d(0,12px,0)}to{opacity:1;transform:translateZ(0)}}@keyframes tabFadeIn{0%{opacity:0;transform:translate3d(0,8px,0)}to{opacity:1;transform:translateZ(0)}}@keyframes tabFadeOut{0%{opacity:1;transform:translateZ(0)}to{opacity:0;transform:translate3d(0,-8px,0)}}@keyframes offlineOpacityPulse{0%,to{opacity:1}50%{opacity:.35}}@keyframes btnShimmerSweep{0%{opacity:0;transform:translate3d(-130%,0,0) skewX(-18deg)}25%{opacity:.45}to{opacity:0;transform:translate3d(160%,0,0) skewX(-18deg)}}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,:after,:before{animation-duration:.001ms!important;animation-iteration-count:1!important;animation-delay:0ms!important;transition-duration:.001ms!important;transition-delay:0ms!important}.gr-card.motion-pending,.gr-section.motion-pending,.hero-entrance.motion-pending,.info-card.motion-pending{opacity:1!important;transform:none!important}.offline-dot{animation:none!important;opacity:1!important}#anatomy-dot{display:none!important}.anatomy-btn:hover,.btn-download-primary:hover,.btn-secondary:hover,.gr-card:hover,.gr-card:hover .gr-icon,.info-card.is-pressed,.info-card:hover{transform:none!important}:focus-visible{outline:2px solid #1d4ed8!important;outline-offset:2px!important}}.hover\:-translate-y-0\.5:hover{--tw-translate-y:-0.125rem;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:border-blue-300:hover{--tw-border-opacity:1;border-color:rgb(147 197 253/var(--tw-border-opacity,1))}.hover\:border-blue-400:hover{--tw-border-opacity:1;border-color:rgb(96 165 250/var(--tw-border-opacity,1))}.hover\:bg-blue-100:hover{--tw-bg-opacity:1;background-color:rgb(219 234 254/var(--tw-bg-opacity,1))}.hover\:bg-blue-50:hover{--tw-bg-opacity:1;background-color:rgb(239 246 255/var(--tw-bg-opacity,1))}.hover\:bg-blue-50\/40:hover{background-color:rgba(239,246,255,.4)}.hover\:bg-blue-50\/50:hover{background-color:rgba(239,246,255,.5)}.hover\:bg-blue-500:hover{--tw-bg-opacity:1;background-color:rgb(59 130 246/var(--tw-bg-opacity,1))}.hover\:bg-blue-600:hover{--tw-bg-opacity:1;background-color:rgb(37 99 235/var(--tw-bg-opacity,1))}.hover\:bg-blue-800:hover{--tw-bg-opacity:1;background-color:rgb(30 64 175/var(--tw-bg-opacity,1))}.hover\:bg-indigo-100:hover{--tw-bg-opacity:1;background-color:rgb(224 231 255/var(--tw-bg-opacity,1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.hover\:text-blue-700:hover{--tw-text-opacity:1;color:rgb(29 78 216/var(--tw-text-opacity,1))}.hover\:shadow-md:hover{--tw-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color),0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.focus\:border-blue-600:focus{--tw-border-opacity:1;border-color:rgb(37 99 235/var(--tw-border-opacity,1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.focus\:ring-blue-600\/30:focus{--tw-ring-color:rgba(37,99,235,.3)}.focus\:ring-blue-600\/40:focus{--tw-ring-color:rgba(37,99,235,.4)}@media (min-width:640px){.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:flex-nowrap{flex-wrap:nowrap}.sm\:p-5{padding:1.25rem}.sm\:p-6{padding:1.5rem}.sm\:p-7{padding:1.75rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-\[13px\]{font-size:13px}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:.875rem;line-height:1.25rem}}@media (min-width:768px){.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}@media (min-width:1024px){.lg\:col-span-5{grid-column:span 5/span 5}.lg\:col-span-7{grid-column:span 7/span 7}.lg\:w-\[420px\]{width:420px}.lg\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}.lg\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.lg\:grid-cols-5{grid-template-columns:repeat(5,minmax(0,1fr))}.lg\:flex-row{flex-direction:row}.lg\:items-center{align-items:center}.lg\:justify-between{justify-content:space-between}}</style>
+<style id="magic-sky-parade-css">
+  .msp-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    height: 110px;
+    overflow: hidden;
+    background: linear-gradient(135deg, #bae6fd 0%, #e0f2fe 48%, #fed7aa 100%);
+    border-bottom: 3px solid #86efac;
+    box-shadow: 0 6px 20px -4px rgba(14, 116, 144, 0.14);
+    font-family: "Arial Rounded MT Bold", "Nunito", "Trebuchet MS", system-ui, sans-serif;
+  }
+  @media (min-width: 768px) {
+    .msp-header { height: 130px; }
+  }
+  .msp-sky-svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+  }
+  .msp-cloud {
+    position: absolute;
+    pointer-events: none;
+    z-index: 2;
+    will-change: transform;
+  }
+  .msp-cloud-1 {
+    top: 6px;
+    left: 10%;
+    animation: mspCloudDrift1 18s ease-in-out infinite;
+  }
+  .msp-cloud-2 {
+    top: 14px;
+    right: 12%;
+    animation: mspCloudDrift2 22s ease-in-out -7s infinite;
+  }
+  .msp-hill {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 30px;
+    width: 100%;
+    pointer-events: none;
+    z-index: 3;
+  }
+  @media (min-width: 768px) {
+    .msp-hill { height: 34px; }
+  }
+  .msp-inner {
+    position: relative;
+    z-index: 30;
+    max-width: 1240px;
+    height: 100%;
+    margin: 0 auto;
+    padding: 6px 10px 8px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    align-content: center;
+    justify-content: space-between;
+    gap: 6px 8px;
+    pointer-events: none;
+  }
+  @media (min-width: 768px) {
+    .msp-inner {
+      flex-wrap: nowrap;
+      padding: 0 20px;
+      gap: 14px;
+    }
+  }
+  .msp-zone {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    pointer-events: auto;
+    position: relative;
+    z-index: 30;
+  }
+  @media (min-width: 768px) {
+    .msp-zone { gap: 10px; }
+  }
+
+  /* Left: Lulu, Milo, Logo */
+  .msp-doll-btn {
+    position: relative;
+    display: inline-flex;
+    align-items: flex-end;
+    background: transparent;
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+    perspective: 500px;
+    transform: translate3d(0, 14px, 0);
+    opacity: 0;
+  }
+  .msp-doll-btn.msp-popped {
+    animation: mspCharPop 450ms ease-out forwards;
+  }
+  .msp-doll-svg {
+    width: 24px;
+    height: 34px;
+    display: block;
+    transition: transform 200ms ease-out;
+  }
+  @media (min-width: 768px) {
+    .msp-doll-svg { width: 42px; height: 58px; }
+  }
+  .msp-doll-btn:hover .msp-doll-svg { transform: translate3d(0, -3px, 0) scale(1.04); }
+
+  /* Lulu animations */
+  .lulu-body-twirl {
+    transform-origin: center center;
+    animation: mspLuluTwirl 3s ease-in-out infinite;
+  }
+  .lulu-arm-wave {
+    transform-origin: 14px 29px;
+    animation: mspLuluWaveLoad 600ms ease-in-out 0.45s 2;
+  }
+  .msp-doll-btn.is-jumping .lulu-jump-wrap,
+  .msp-doll-btn.is-jumping .milo-jump-wrap {
+    animation: mspHappyJump 520ms ease-out;
+  }
+  .lulu-heart {
+    position: absolute;
+    left: 50%;
+    top: -6px;
+    width: 16px;
+    height: 16px;
+    margin-left: -8px;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .msp-doll-btn.show-heart .lulu-heart {
+    animation: mspHeartFloat 750ms ease-out forwards;
+  }
+
+  /* Milo bounce */
+  .milo-bounce-wrap {
+    animation: mspMiloBounce 1.8s ease-in-out infinite;
+  }
+
+  /* Logo Pill & 12-star Confetti */
+  .msp-logo-wrap { position: relative; display: inline-flex; align-items: center; }
+  .msp-logo-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: #ffffff;
+    border: 3px solid #fbbf24;
+    border-radius: 9999px;
+    padding: 5px 10px;
+    font-weight: 900;
+    font-size: 12px;
+    line-height: 1;
+    letter-spacing: 0.02em;
+    box-shadow: 0 3px 0 #f59e0b, 0 4px 10px rgba(15, 23, 42, 0.08);
+    cursor: pointer;
+    transition: transform 200ms ease-out;
+    white-space: nowrap;
+  }
+  @media (min-width: 768px) {
+    .msp-logo-pill { padding: 8px 16px; font-size: 17px; gap: 6px; }
+  }
+  .msp-logo-pill:hover { transform: translate3d(0, -2px, 0) scale(1.02); }
+  .msp-star-burst {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 0;
+    height: 0;
+    pointer-events: none;
+    z-index: 40;
+  }
+  .msp-burst-star {
+    position: absolute;
+    left: -7px;
+    top: -7px;
+    width: 14px;
+    height: 14px;
+    opacity: 0;
+    animation: mspStarBurst 700ms ease-out forwards;
+  }
+
+  /* Center: 4 Big Rounded Nav Buttons */
+  .msp-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    order: 3;
+    width: 100%;
+  }
+  @media (min-width: 768px) {
+    .msp-nav {
+      gap: 10px;
+      order: 0;
+      width: auto;
+    }
+  }
+  .msp-nav-btn {
+    background: #ffffff;
+    border: 2.5px solid #38bdf8;
+    border-radius: 9999px;
+    padding: 4px 10px;
+    font-size: 11.5px;
+    font-weight: 800;
+    color: #0f172a;
+    box-shadow: 0 2px 0 #7dd3fc;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: transform 200ms ease-out, border-color 200ms ease-out, background-color 200ms ease-out;
+  }
+  @media (min-width: 768px) {
+    .msp-nav-btn { padding: 8px 18px; font-size: 15px; border-width: 3px; box-shadow: 0 3px 0 #7dd3fc; }
+  }
+  .msp-nav-btn:hover {
+    transform: translate3d(0, -2px, 0);
+    border-color: #2563eb;
+    background: #f0f9ff;
+  }
+  .msp-nav-btn.is-active {
+    background: #eff6ff;
+    border-color: #2563eb;
+    color: #1d4ed8;
+    box-shadow: 0 3px 0 #2563eb;
+  }
+
+  /* Right: Avatar, Star Pill, Moon Pause */
+  .msp-avatar {
+    width: 30px;
+    height: 30px;
+    border-radius: 9999px;
+    background: #fef08a;
+    border: 3px solid #ffffff;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.14);
+    overflow: hidden;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  @media (min-width: 768px) {
+    .msp-avatar { width: 40px; height: 40px; }
+  }
+  .msp-stars-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: #ffffff;
+    border: 3px solid #fbbf24;
+    border-radius: 9999px;
+    padding: 4px 8px;
+    font-size: 11px;
+    font-weight: 900;
+    color: #b45309;
+    box-shadow: 0 2px 0 #f59e0b;
+    white-space: nowrap;
+  }
+  @media (min-width: 768px) {
+    .msp-stars-pill { padding: 6px 12px; font-size: 14px; }
+  }
+  .msp-pause-btn {
+    width: 30px;
+    height: 30px;
+    border-radius: 9999px;
+    background: #1e1b4b;
+    color: #fde047;
+    border: 2px solid #ffffff;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.22);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: transform 200ms ease-out, background-color 200ms ease-out;
+  }
+  @media (min-width: 768px) {
+    .msp-pause-btn { width: 34px; height: 34px; }
+  }
+  .msp-pause-btn:hover { transform: translate3d(0, -1px, 0) scale(1.06); }
+  .msp-pause-btn.is-paused { background: #334155; color: #f8fafc; }
+
+  /* 5 Floating Balloons (behind z-30 nav controls, clickable in sky) */
+  .msp-balloons-layer {
+    position: absolute;
+    inset: 0;
+    z-index: 15;
+    pointer-events: none;
+  }
+  .msp-balloon {
+    position: absolute;
+    top: 2px;
+    background: transparent;
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+    pointer-events: auto;
+    opacity: 0;
+    transform: translate3d(0, 18px, 0);
+  }
+  .msp-balloon.msp-popped-in {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+    transition: transform 400ms ease-out, opacity 400ms ease-out;
+  }
+  .msp-balloon-float {
+    display: block;
+    animation: mspBalloonBob var(--dur, 3.6s) ease-in-out var(--delay, 0s) infinite;
+  }
+  .msp-balloon-svg { width: 22px; height: 38px; display: block; }
+  @media (min-width: 768px) {
+    .msp-balloon-svg { width: 28px; height: 46px; }
+  }
+  .msp-string {
+    transform-origin: 14px 28px;
+    animation: mspStringSway 2.6s ease-in-out var(--delay, 0s) infinite;
+  }
+  .msp-balloon.is-popping .msp-balloon-float {
+    animation: mspBalloonPop 300ms ease-out forwards;
+  }
+  .msp-balloon.is-hidden {
+    pointer-events: none;
+    opacity: 0 !important;
+  }
+  .msp-balloon.is-respawning .msp-balloon-float {
+    animation: mspBalloonRespawn 650ms ease-out forwards;
+  }
+
+  /* Webby the Spider Hero */
+  .msp-webby {
+    position: absolute;
+    left: 6px;
+    bottom: 2px;
+    z-index: 18;
+    pointer-events: none;
+    opacity: 0;
+    transform: translate3d(-140px, -45px, 0);
+  }
+  @media (min-width: 768px) {
+    .msp-webby { left: 16px; }
+  }
+  .msp-webby.is-swing-in {
+    animation: mspWebbyIn 750ms ease-out forwards;
+  }
+  .msp-webby.is-posing {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+  .msp-webby.is-posing .webby-wave-arm {
+    transform-origin: 14px 36px;
+    animation: mspWebbyWave 450ms ease-in-out 3;
+  }
+  .msp-webby.is-swing-out {
+    animation: mspWebbyOut 700ms ease-in-out forwards;
+  }
+
+  /* Keyframes (transform & opacity only) */
+  @keyframes mspCharPop {
+    0% { opacity: 0; transform: translate3d(0, 14px, 0) scale(0.92); }
+    100% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+  }
+  @keyframes mspCloudDrift1 {
+    0%, 100% { transform: translate3d(0, 0, 0); }
+    50% { transform: translate3d(38px, 2px, 0); }
+  }
+  @keyframes mspCloudDrift2 {
+    0%, 100% { transform: translate3d(0, 0, 0); }
+    50% { transform: translate3d(-42px, -2px, 0); }
+  }
+  @keyframes mspLuluTwirl {
+    0%, 76% { transform: rotateY(0deg); }
+    100% { transform: rotateY(360deg); }
+  }
+  @keyframes mspLuluWaveLoad {
+    0%, 100% { transform: rotate(0deg); }
+    50% { transform: rotate(-28deg); }
+  }
+  @keyframes mspMiloBounce {
+    0%, 100% { transform: translate3d(-3px, 0, 0); }
+    50% { transform: translate3d(3px, -3px, 0); }
+  }
+  @keyframes mspHappyJump {
+    0%, 100% { transform: translate3d(0, 0, 0); }
+    45% { transform: translate3d(0, -15px, 0); }
+  }
+  @keyframes mspHeartFloat {
+    0% { opacity: 0; transform: translate3d(0, 4px, 0) scale(0.7); }
+    25% { opacity: 1; }
+    100% { opacity: 0; transform: translate3d(0, -24px, 0) scale(1.1); }
+  }
+  @keyframes mspBalloonBob {
+    0%, 100% { transform: translate3d(0, 0, 0); }
+    50% { transform: translate3d(0, -9px, 0); }
+  }
+  @keyframes mspStringSway {
+    0%, 100% { transform: rotate(-4deg); }
+    50% { transform: rotate(4deg); }
+  }
+  @keyframes mspBalloonPop {
+    0% { opacity: 1; transform: scale(1); }
+    100% { opacity: 0; transform: scale(1.3); }
+  }
+  @keyframes mspBalloonRespawn {
+    0% { opacity: 0; transform: translate3d(0, 28px, 0) scale(0.88); }
+    100% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+  }
+  @keyframes mspStarBurst {
+    0% { opacity: 1; transform: translate3d(0, 0, 0) scale(0.6) rotate(0deg); }
+    100% { opacity: 0; transform: translate3d(var(--tx, 0px), var(--ty, -30px), 0) scale(1.15) rotate(160deg); }
+  }
+  @keyframes mspWebbyIn {
+    0% { opacity: 0; transform: translate3d(-140px, -45px, 0) rotate(-10deg); }
+    100% { opacity: 1; transform: translate3d(0, 0, 0) rotate(0deg); }
+  }
+  @keyframes mspWebbyWave {
+    0%, 100% { transform: rotate(0deg); }
+    50% { transform: rotate(-22deg); }
+  }
+  @keyframes mspWebbyOut {
+    0% { opacity: 1; transform: translate3d(0, 0, 0) rotate(0deg); }
+    100% { opacity: 0; transform: translate3d(130px, -55px, 0) rotate(12deg); }
+  }
+
+  /* Pause Toggle & Reduced Motion */
+  .msp-header.animations-paused .msp-cloud,
+  .msp-header.animations-paused .lulu-body-twirl,
+  .msp-header.animations-paused .lulu-arm-wave,
+  .msp-header.animations-paused .milo-bounce-wrap,
+  .msp-header.animations-paused .msp-balloon-float,
+  .msp-header.animations-paused .msp-string {
+    animation-play-state: paused !important;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .msp-cloud,
+    .lulu-body-twirl,
+    .lulu-arm-wave,
+    .milo-bounce-wrap,
+    .msp-balloon-float,
+    .msp-string {
+      animation: none !important;
+    }
+    .msp-doll-btn,
+    .msp-balloon {
+      opacity: 1 !important;
+      transform: none !important;
+      animation: none !important;
+    }
+    .msp-webby {
+      display: none !important;
+    }
+  }
+</style>
+</head>
+<body class="min-h-screen antialiased text-slate-900">
+
+<header id="magic-sky-header" class="msp-header" aria-label="Kids LMS Magic Sky Parade Header">
+  <!-- Soft Rainbow Arc -->
+  <svg class="msp-sky-svg" viewBox="0 0 1200 130" preserveAspectRatio="none" aria-hidden="true">
+    <g fill="none" stroke-linecap="round" opacity="0.48">
+      <path d="M 160 128 Q 600 -38 1040 128" stroke="#fca5a5" stroke-width="8"/>
+      <path d="M 172 128 Q 600 -26 1028 128" stroke="#fdba74" stroke-width="8"/>
+      <path d="M 184 128 Q 600 -14 1016 128" stroke="#fde047" stroke-width="8"/>
+      <path d="M 196 128 Q 600 -2 1004 128" stroke="#86efac" stroke-width="8"/>
+      <path d="M 208 128 Q 600 10 992 128" stroke="#93c5fd" stroke-width="8"/>
+      <path d="M 220 128 Q 600 22 980 128" stroke="#c4b5fd" stroke-width="8"/>
+    </g>
+  </svg>
+
+  <!-- 2 Smiling Drifting Clouds -->
+  <svg class="msp-cloud msp-cloud-1" width="76" height="42" viewBox="0 0 76 42" aria-hidden="true">
+    <path d="M18 36h42a12 12 0 0 0 2-23.8A16 16 0 0 0 30.8 9 13 13 0 0 0 10 20a10 10 0 0 0 8 16z" fill="#ffffff" opacity="0.92"/>
+    <circle cx="31" cy="23" r="1.8" fill="#334155"/><circle cx="43" cy="23" r="1.8" fill="#334155"/>
+    <path d="M33 27q4 4 8 0" fill="none" stroke="#334155" stroke-width="1.8" stroke-linecap="round"/>
+  </svg>
+  <svg class="msp-cloud msp-cloud-2" width="68" height="38" viewBox="0 0 76 42" aria-hidden="true">
+    <path d="M18 36h42a12 12 0 0 0 2-23.8A16 16 0 0 0 30.8 9 13 13 0 0 0 10 20a10 10 0 0 0 8 16z" fill="#ffffff" opacity="0.9"/>
+    <circle cx="31" cy="23" r="1.8" fill="#334155"/><circle cx="43" cy="23" r="1.8" fill="#334155"/>
+    <path d="M33 27q4 4 8 0" fill="none" stroke="#334155" stroke-width="1.8" stroke-linecap="round"/>
+  </svg>
+
+  <!-- Wavy Green Hill -->
+  <svg class="msp-hill" viewBox="0 0 1200 34" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 18 Q 220 2 450 18 T 900 16 T 1200 18 L 1200 34 L 0 34 Z" fill="#86efac" opacity="0.7"/>
+    <path d="M0 24 Q 180 8 380 22 T 820 20 T 1200 22 L 1200 34 L 0 34 Z" fill="#4ade80"/>
+  </svg>
+
+  <!-- 5 Floating Balloons (Red, Yellow, Mint, Purple, Sky Blue) -->
+  <div class="msp-balloons-layer" id="msp-balloons-layer">
+    <button type="button" class="msp-balloon" style="left:19%;--dur:3.2s;--delay:0s;" aria-label="Pop red balloon" data-color="#ef4444">
+      <span class="msp-balloon-float"><svg class="msp-balloon-svg" viewBox="0 0 28 46"><ellipse cx="14" cy="14" rx="11" ry="13" fill="#ef4444"/><ellipse cx="10" cy="9" rx="3" ry="4.5" fill="#ffffff" opacity="0.45"/><polygon points="12,27 16,27 14,29" fill="#ef4444"/><path class="msp-string" d="M14 29 Q11 36 15 41 Q17 44 13 46" fill="none" stroke="#64748b" stroke-width="1.4"/></svg></span>
+    </button>
+    <button type="button" class="msp-balloon" style="left:33%;--dur:3.8s;--delay:-1.1s;" aria-label="Pop yellow balloon" data-color="#facc15">
+      <span class="msp-balloon-float"><svg class="msp-balloon-svg" viewBox="0 0 28 46"><ellipse cx="14" cy="14" rx="11" ry="13" fill="#facc15"/><ellipse cx="10" cy="9" rx="3" ry="4.5" fill="#ffffff" opacity="0.55"/><polygon points="12,27 16,27 14,29" fill="#facc15"/><path class="msp-string" d="M14 29 Q17 36 13 41 Q11 44 15 46" fill="none" stroke="#64748b" stroke-width="1.4"/></svg></span>
+    </button>
+    <button type="button" class="msp-balloon" style="left:50%;--dur:4.3s;--delay:-0.5s;" aria-label="Pop mint balloon" data-color="#34d399">
+      <span class="msp-balloon-float"><svg class="msp-balloon-svg" viewBox="0 0 28 46"><ellipse cx="14" cy="14" rx="11" ry="13" fill="#34d399"/><ellipse cx="10" cy="9" rx="3" ry="4.5" fill="#ffffff" opacity="0.45"/><polygon points="12,27 16,27 14,29" fill="#34d399"/><path class="msp-string" d="M14 29 Q11 36 15 41 Q17 44 13 46" fill="none" stroke="#64748b" stroke-width="1.4"/></svg></span>
+    </button>
+    <button type="button" class="msp-balloon" style="left:67%;--dur:3.5s;--delay:-1.9s;" aria-label="Pop purple balloon" data-color="#a855f7">
+      <span class="msp-balloon-float"><svg class="msp-balloon-svg" viewBox="0 0 28 46"><ellipse cx="14" cy="14" rx="11" ry="13" fill="#a855f7"/><ellipse cx="10" cy="9" rx="3" ry="4.5" fill="#ffffff" opacity="0.45"/><polygon points="12,27 16,27 14,29" fill="#a855f7"/><path class="msp-string" d="M14 29 Q17 36 13 41 Q11 44 15 46" fill="none" stroke="#64748b" stroke-width="1.4"/></svg></span>
+    </button>
+    <button type="button" class="msp-balloon" style="left:80%;--dur:4.0s;--delay:-1.4s;" aria-label="Pop sky blue balloon" data-color="#38bdf8">
+      <span class="msp-balloon-float"><svg class="msp-balloon-svg" viewBox="0 0 28 46"><ellipse cx="14" cy="14" rx="11" ry="13" fill="#38bdf8"/><ellipse cx="10" cy="9" rx="3" ry="4.5" fill="#ffffff" opacity="0.5"/><polygon points="12,27 16,27 14,29" fill="#38bdf8"/><path class="msp-string" d="M14 29 Q11 36 15 41 Q17 44 13 46" fill="none" stroke="#64748b" stroke-width="1.4"/></svg></span>
+    </button>
+  </div>
+
+  <!-- Webby the Friendly Spider Hero -->
+  <div class="msp-webby" id="msp-webby" aria-hidden="true">
+    <svg width="56" height="62" viewBox="0 0 56 62">
+      <!-- White curved web -->
+      <path d="M 4 0 Q 26 14 28 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+      <!-- Spider legs (friendly rounded curves) -->
+      <path d="M 18 36 Q 8 34 6 40 M 18 40 Q 7 42 6 48 M 38 36 Q 48 34 50 40 M 38 40 Q 49 42 50 48" fill="none" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+      <!-- Blue & Red suit body + head -->
+      <ellipse cx="28" cy="43" rx="10" ry="9" fill="#2563eb"/>
+      <circle cx="28" cy="39" r="5" fill="#ef4444"/>
+      <circle cx="28" cy="27" r="10" fill="#ef4444"/>
+      <!-- Big friendly eyes & cute smile -->
+      <circle cx="24.5" cy="26" r="3.4" fill="#ffffff"/><circle cx="31.5" cy="26" r="3.4" fill="#ffffff"/>
+      <circle cx="25" cy="26" r="1.7" fill="#0f172a"/><circle cx="31" cy="26" r="1.7" fill="#0f172a"/>
+      <circle cx="25.6" cy="25.2" r="0.6" fill="#ffffff"/><circle cx="31.6" cy="25.2" r="0.6" fill="#ffffff"/>
+      <path d="M 24.5 31 Q 28 34.5 31.5 31" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+      <!-- Waving / Thumbs-up arm -->
+      <g class="webby-wave-arm">
+        <path d="M 18 36 Q 11 28 12 22" fill="none" stroke="#ef4444" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="12" cy="21" r="2.6" fill="#ef4444"/>
+        <path d="M 12 20 L 12 16" stroke="#fde047" stroke-width="2" stroke-linecap="round"/>
+      </g>
+    </svg>
+  </div>
+
+  <!-- Foreground 3-Zone Layout -->
+  <div class="msp-inner">
+    <!-- Left: Lulu, Milo, and KIDS LEARN LAND Logo -->
+    <div class="msp-zone">
+      <!-- 1. Lulu the Dancing Doll -->
+      <button type="button" class="msp-doll-btn" id="msp-lulu" aria-label="Lulu the Dancing Doll — click to jump with heart">
+        <svg class="lulu-heart" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 18s-7-4.6-8.6-8.9C.2 6 2.5 3 5.7 3c1.9 0 3.5 1 4.3 2.4C10.8 4 12.4 3 14.3 3c3.2 0 5.5 3 4.3 6.1C17 13.4 10 18 10 18z" fill="#ec4899"/></svg>
+        <span class="lulu-jump-wrap">
+          <svg class="msp-doll-svg" viewBox="0 0 42 58" aria-hidden="true">
+            <g class="lulu-body-twirl">
+              <!-- Brown pigtails + pink ties -->
+              <circle cx="10" cy="14" r="5" fill="#78350f"/><circle cx="32" cy="14" r="5" fill="#78350f"/>
+              <circle cx="14" cy="13" r="2" fill="#ec4899"/><circle cx="28" cy="13" r="2" fill="#ec4899"/>
+              <!-- Head & smile -->
+              <circle cx="21" cy="15" r="8" fill="#fde68a"/>
+              <path d="M13 13 Q21 6 29 13" fill="#78350f"/>
+              <circle cx="18" cy="15.5" r="1.2" fill="#0f172a"/><circle cx="24" cy="15.5" r="1.2" fill="#0f172a"/>
+              <path d="M18.5 19 Q21 21.5 23.5 19" fill="none" stroke="#be123c" stroke-width="1.4" stroke-linecap="round"/>
+              <!-- Waving arm -->
+              <g class="lulu-arm-wave">
+                <path d="M14 26 L7 19" stroke="#fde68a" stroke-width="3" stroke-linecap="round"/>
+              </g>
+              <path d="M28 26 L34 33" stroke="#fde68a" stroke-width="3" stroke-linecap="round"/>
+              <!-- Yellow frock -->
+              <path d="M15 24 L27 24 L32 45 L10 45 Z" fill="#facc15" stroke="#eab308" stroke-width="1.2"/>
+              <!-- Legs & pink shoes -->
+              <line x1="17" y1="45" x2="17" y2="52" stroke="#fde68a" stroke-width="3"/>
+              <line x1="25" y1="45" x2="25" y2="52" stroke="#fde68a" stroke-width="3"/>
+              <ellipse cx="16" cy="53.5" rx="4" ry="2.5" fill="#ec4899"/>
+              <ellipse cx="26" cy="53.5" rx="4" ry="2.5" fill="#ec4899"/>
+            </g>
+          </svg>
+        </span>
+      </button>
+
+      <!-- 2. Milo the Dancing Doll -->
+      <button type="button" class="msp-doll-btn" id="msp-milo" aria-label="Milo the Dancing Doll — click for happy jump">
+        <span class="milo-jump-wrap">
+          <span class="milo-bounce-wrap" style="display:block;">
+            <svg class="msp-doll-svg" viewBox="0 0 42 58" aria-hidden="true">
+              <!-- Head & Blue Cap -->
+              <circle cx="21" cy="16" r="8" fill="#fed7aa"/>
+              <path d="M13 13 Q21 4 29 13 Z" fill="#2563eb"/>
+              <path d="M21 12 L33 13.5" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="18.5" cy="16.5" r="1.2" fill="#0f172a"/><circle cx="24" cy="16.5" r="1.2" fill="#0f172a"/>
+              <path d="M18.5 20 Q21 22.5 23.5 20" fill="none" stroke="#9a3412" stroke-width="1.4" stroke-linecap="round"/>
+              <!-- Arms -->
+              <path d="M14 27 L8 34 M28 27 L34 34" stroke="#fed7aa" stroke-width="3" stroke-linecap="round"/>
+              <!-- White shirt + Red overalls -->
+              <rect x="14" y="24" width="14" height="10" rx="2" fill="#ffffff"/>
+              <rect x="14" y="30" width="14" height="16" rx="2" fill="#ef4444"/>
+              <line x1="16.5" y1="24" x2="16.5" y2="31" stroke="#ef4444" stroke-width="2.5"/>
+              <line x1="25.5" y1="24" x2="25.5" y2="31" stroke="#ef4444" stroke-width="2.5"/>
+              <!-- Legs & sneakers -->
+              <line x1="17.5" y1="46" x2="17.5" y2="52" stroke="#1d4ed8" stroke-width="3.2"/>
+              <line x1="24.5" y1="46" x2="24.5" y2="52" stroke="#1d4ed8" stroke-width="3.2"/>
+              <ellipse cx="16.5" cy="53.5" rx="4" ry="2.5" fill="#1e293b"/>
+              <ellipse cx="25.5" cy="53.5" rx="4" ry="2.5" fill="#1e293b"/>
+            </svg>
+          </span>
+        </span>
+      </button>
+
+      <!-- Logo Pill -->
+      <div class="msp-logo-wrap">
+        <button type="button" class="msp-logo-pill" id="msp-logo-btn" aria-label="KIDS LEARN LAND — click for star confetti">
+          <span style="color:#ef4444">KIDS</span>
+          <span style="color:#2563eb">LEARN</span>
+          <span style="color:#16a34a">LAND</span>
+        </button>
+        <span class="msp-star-burst" id="msp-star-burst" aria-hidden="true"></span>
+      </div>
+    </div>
+
+    <!-- Center: 4 Big Rounded Nav Buttons -->
+    <nav class="msp-nav msp-zone" aria-label="Kids LMS Navigation">
+      <button type="button" class="msp-nav-btn is-active" aria-current="page">Home</button>
+      <button type="button" class="msp-nav-btn">Learn</button>
+      <button type="button" class="msp-nav-btn">Games</button>
+      <button type="button" class="msp-nav-btn">My Stars</button>
+    </nav>
+
+    <!-- Right: Kid Avatar, Star Points Pill, Moon Pause Button -->
+    <div class="msp-zone">
+      <div class="msp-avatar" title="Student Avatar" aria-label="Kid Avatar">
+        <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true">
+          <circle cx="14" cy="14" r="9" fill="#fed7aa"/>
+          <path d="M5 12 Q14 2 23 12" fill="#78350f"/>
+          <circle cx="11" cy="14" r="1.4" fill="#0f172a"/><circle cx="17" cy="14" r="1.4" fill="#0f172a"/>
+          <path d="M10.5 18 Q14 21 17.5 18" fill="none" stroke="#be123c" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="msp-stars-pill" aria-label="Star Points">
+        <svg width="14" height="14" viewBox="0 0 20 20" aria-hidden="true"><polygon points="10,1 12.9,7 19.5,7.6 14.5,12 16,18.5 10,15 4,18.5 5.5,12 0.5,7.6 7.1,7" fill="#f59e0b"/></svg>
+        <span id="msp-star-count">250</span>
+      </div>
+      <button type="button" class="msp-pause-btn" id="msp-pause-btn" aria-label="Pause animations" aria-pressed="false" title="Pause / Resume header animations">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 pb-16">
+  <!-- Always-Visible 4-Item Ground Rules Banner -->
+  <section class="gr-section relative overflow-hidden bg-white rounded-2xl border border-blue-200/80 shadow-sm p-4 sm:p-5 mb-6" aria-label="Workshop Ground Rules">
+    <div class="absolute inset-y-0 left-0 w-1.5 bg-gradient-to-b from-blue-600 to-indigo-600"></div>
+    <div class="flex items-center gap-2 mb-3 pl-2">
+      <span class="relative flex h-2.5 w-2.5">
+        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-500 opacity-75"></span>
+        <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-blue-600"></span>
+      </span>
+      <span class="text-xs font-bold uppercase tracking-wider text-blue-700">Ground Rules &mdash; Always Active</span>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pl-2">
+      <div class="gr-card bg-slate-50/90 hover:bg-blue-50/50 border border-slate-200/80 rounded-xl p-3 text-xs text-slate-600">
+        <strong class="flex items-center gap-1.5 text-slate-900 text-sm mb-0.5"><svg class="gr-icon w-4 h-4 text-blue-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg><span>1. Fictional Sample Data</span></strong>All 40 attached files are synthetic workshop datasets &mdash; no real institutional, faculty, or student records.
+      </div>
+      <div class="gr-card bg-slate-50/90 hover:bg-blue-50/50 border border-slate-200/80 rounded-xl p-3 text-xs text-slate-600">
+        <strong class="flex items-center gap-1.5 text-slate-900 text-sm mb-0.5"><svg class="gr-icon w-4 h-4 text-blue-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg><span>2. Anonymise Before Real Use</span></strong>Remove student names, roll numbers, emails, and PII before uploading any real file to an AI tool.
+      </div>
+      <div class="gr-card bg-slate-50/90 hover:bg-blue-50/50 border border-slate-200/80 rounded-xl p-3 text-xs text-slate-600">
+        <strong class="flex items-center gap-1.5 text-slate-900 text-sm mb-0.5"><svg class="gr-icon w-4 h-4 text-blue-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg><span>3. Human Decides</span></strong>AI structures, summarises, and flags anomalies; leadership, CoE, and faculty own every decision.
+      </div>
+      <div class="gr-card bg-slate-50/90 hover:bg-blue-50/50 border border-slate-200/80 rounded-xl p-3 text-xs text-slate-600">
+        <strong class="flex items-center gap-1.5 text-slate-900 text-sm mb-0.5"><svg class="gr-icon w-4 h-4 text-blue-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg><span>4. Verify Every Number &amp; Citation</span></strong>Recompute totals, inspect formulas, and check every reference or rule against primary records.
+      </div>
+    </div>
+  </section>
+
+  <div class="hero-entrance bg-gradient-to-br from-white via-blue-50/70 to-indigo-50/70 border border-blue-200/80 rounded-2xl p-6 sm:p-7 mb-6 shadow-sm flex flex-col lg:flex-row lg:items-center lg:justify-between gap-5">
+    <div>
+      <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 mb-2">5-Part Prompting for Academic &amp; Institutional Work</h1>
+      <p class="text-slate-600 max-w-2xl text-sm sm:text-base m-0">Learn the Role + Context + Task + Output Format + Controls pattern and preview <code class="px-1.5 py-0.5 rounded bg-white/80 font-mono text-xs border border-slate-200">Institute_KPIs.xlsx</code> directly offline in your browser.</p>
+    </div>
+    <div class="flex flex-wrap gap-3 shrink-0">
+      <a class="btn-download-primary inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-blue-700 to-indigo-600 text-white font-semibold text-sm shadow-md shadow-blue-700/20" href="Split_Data_Files/Institute_KPIs.xlsx" download><span>Download Institute_KPIs.xlsx</span></a>
+      <a class="btn-secondary inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white text-blue-700 border border-blue-200 font-semibold text-sm shadow-sm hover:bg-blue-50" href="index.html">Full Workbench &rarr;</a>
+    </div>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+    <div class="info-card bg-white rounded-2xl border border-slate-200 border-t-4 border-t-blue-600 p-5 shadow-sm cursor-pointer"><div class="text-xs font-bold uppercase tracking-wider text-blue-700 mb-1.5">What It Is</div><p class="text-sm text-slate-600 m-0">A structured 5-part prompt blueprint (Role, Context, Task, Output Format, Controls) paired with attached <code class="font-mono text-xs">.xlsx</code> or <code class="font-mono text-xs">.csv</code> workbooks.</p></div>
+    <div class="info-card bg-white rounded-2xl border border-slate-200 border-t-4 border-t-amber-500 p-5 shadow-sm cursor-pointer"><div class="text-xs font-bold uppercase tracking-wider text-amber-700 mb-1.5">The Problem</div><p class="text-sm text-slate-600 m-0">Short unstructured prompts guess column meanings, skip status cross-checks, and invite hallucinated numbers.</p></div>
+    <div class="info-card bg-white rounded-2xl border border-slate-200 border-t-4 border-t-emerald-600 p-5 shadow-sm cursor-pointer"><div class="text-xs font-bold uppercase tracking-wider text-emerald-700 mb-1.5">The Benefit</div><p class="text-sm text-slate-600 m-0">Reproducible, committee-ready dashboards and tables every cycle &mdash; with zero raw spreadsheet rows pasted into prompt templates.</p></div>
+  </div>
+
+  <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 mb-6 shadow-sm">
+    <h2 class="text-lg font-bold text-slate-900 mt-0 mb-1">Live Offline Widget: <code class="px-1.5 py-0.5 rounded bg-slate-100 font-mono text-sm">Split_Data_Files/Institute_KPIs.xlsx</code> (First 10 Rows)</h2>
+    <p class="text-sm text-slate-600 mt-0 mb-3">Toggle <strong>Preview First 10 Rows</strong> to parse <code class="font-mono text-xs">Institute_KPIs.xlsx</code> directly in-browser via pure JS, or upload your own anonymised <code class="font-mono text-xs">.xlsx</code> / <code class="font-mono text-xs">.csv</code> file.</p>
+    <div class="flex flex-wrap gap-2 items-center p-3 bg-slate-50 border border-slate-200 rounded-xl">
+      <a class="inline-flex items-center px-3 py-1.5 rounded-lg bg-blue-700 text-white text-xs font-semibold hover:bg-blue-800 transition-colors" href="Split_Data_Files/Institute_KPIs.xlsx" download>Download Institute_KPIs.xlsx</a>
+      <label class="inline-flex items-center px-3 py-1.5 rounded-lg border border-dashed border-blue-500 bg-white text-blue-700 text-xs font-semibold cursor-pointer hover:bg-blue-50 transition-colors">Upload .xlsx / .csv<input type="file" class="hidden" id="standalone-upload" accept=".xlsx,.csv"></label>
+      <button class="px-3 py-1.5 rounded-lg bg-white text-slate-700 border border-slate-300 text-xs font-semibold hover:bg-slate-100 transition-colors cursor-pointer" id="standalone-preview-btn">Preview First 10 Rows</button>
+    </div>
+    <div id="standalone-preview"></div>
+  </div>
+
+  <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 mb-6 shadow-sm">
+    <h2 class="text-lg font-bold text-slate-900 mt-0 mb-3">5-Part Prompt Anatomy (Click Each Part)</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 mb-4" id="anatomy-strip">
+      <span id="anatomy-dot" aria-hidden="true"></span>
+      <button class="anatomy-btn active text-left p-3.5 rounded-xl border border-blue-600 bg-blue-50/70 ring-2 ring-blue-600/20 cursor-pointer" data-part="role"><div class="text-[11px] font-bold uppercase text-blue-700">Part 1</div><div class="text-sm font-bold text-slate-900 my-0.5">Role</div><div class="text-xs text-slate-600">Who the AI acts as</div></button>
+      <button class="anatomy-btn text-left p-3.5 rounded-xl border border-slate-200 bg-slate-50/80 hover:border-blue-300 cursor-pointer" data-part="context"><div class="text-[11px] font-bold uppercase text-blue-700">Part 2</div><div class="text-sm font-bold text-slate-900 my-0.5">Context</div><div class="text-xs text-slate-600">Attached file &amp; audience</div></button>
+      <button class="anatomy-btn text-left p-3.5 rounded-xl border border-slate-200 bg-slate-50/80 hover:border-blue-300 cursor-pointer" data-part="task"><div class="text-[11px] font-bold uppercase text-blue-700">Part 3</div><div class="text-sm font-bold text-slate-900 my-0.5">Task</div><div class="text-xs text-slate-600">Numbered analytical steps</div></button>
+      <button class="anatomy-btn text-left p-3.5 rounded-xl border border-slate-200 bg-slate-50/80 hover:border-blue-300 cursor-pointer" data-part="format"><div class="text-[11px] font-bold uppercase text-blue-700">Part 4</div><div class="text-sm font-bold text-slate-900 my-0.5">Output Format</div><div class="text-xs text-slate-600">Tables, bullets, templates</div></button>
+      <button class="anatomy-btn text-left p-3.5 rounded-xl border border-slate-200 bg-slate-50/80 hover:border-blue-300 cursor-pointer" data-part="controls"><div class="text-[11px] font-bold uppercase text-blue-700">Part 5</div><div class="text-sm font-bold text-slate-900 my-0.5">Controls</div><div class="text-xs text-slate-600">Guardrails &amp; no-hallucination</div></button>
+    </div>
+    <div class="bg-slate-50 border border-slate-200 rounded-xl p-4" id="anatomy-detail"></div>
+  </div>
+
+  <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 mb-6 shadow-sm">
+    <h2 class="text-lg font-bold text-slate-900 mt-0 mb-4">Before vs. After Comparison (Case #1 &mdash; Institute Performance Dashboard)</h2>
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+      <div>
+        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-50 text-amber-800 border border-amber-200 mb-2">Before &mdash; Unstructured One-Liner</span>
+        <div class="bg-slate-900 text-slate-100 rounded-xl overflow-hidden border border-slate-800">
+          <div class="flex justify-between items-center px-3.5 py-2 bg-slate-800/90 text-slate-300 text-xs font-semibold"><span>Vague Prompt (Avoid)</span><button class="code-copy-btn px-2.5 py-1 rounded-lg bg-slate-700 hover:bg-blue-600 text-white text-xs font-semibold cursor-pointer" data-copy-target="before-prompt-code">Copy</button></div>
+          <pre class="p-3.5 font-mono text-xs sm:text-[13px] leading-relaxed whitespace-pre-wrap break-words m-0" id="before-prompt-code">Look at our college KPI sheet and tell me what is going wrong and what we should do.</pre>
+        </div>
+        <p class="text-xs sm:text-sm text-slate-600 mt-2 mb-0"><strong>Why it fails:</strong> No role perspective, no &gt;10% priority rule, no cross-check against the sheet's <code class="font-mono text-xs">Status</code> column, and no reusable layout.</p>
+      </div>
+      <div>
+        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200 mb-2">After &mdash; Complete 5-Part Prompt (File-Attached)</span>
+        <div class="bg-slate-900 text-slate-100 rounded-xl overflow-hidden border border-slate-800">
+          <div class="flex justify-between items-center px-3.5 py-2 bg-slate-800/90 text-slate-300 text-xs font-semibold"><span>Structured 5-Part Prompt</span><button class="code-copy-btn px-2.5 py-1 rounded-lg bg-slate-700 hover:bg-blue-600 text-white text-xs font-semibold cursor-pointer" data-copy-target="after-prompt-code">Copy</button></div>
+          <pre class="p-3.5 font-mono text-xs sm:text-[13px] leading-relaxed whitespace-pre-wrap break-words m-0" id="after-prompt-code">Role: Act as an Academic Strategy &amp; Institutional Analytics Advisor supporting a College Director.
+
+Context: I have attached Split_Data_Files/Institute_KPIs.xlsx (sheet "Institute KPIs", 43 rows across Admissions, Academic, and Research categories with columns including Metric, Category, Current Month, Previous Month, Target, Variance vs Target, Unit, Trend, Status, Frequency, Department, Owner, Priority, Benchmark, Action Required).
+
+Task:
+1) Summarise performance in 5-7 concise bullet lines grouped by Category.
+2) Independently flag any metric more than 10% below its Target or Benchmark as a priority, then cross-check your flags against the existing Status column and report any disagreement.
+3) For each flagged metric, propose one concrete corrective action citing the named Owner if appropriate, or recommending a better owner role.
+
+Output Format: Deliver a reusable one-page monthly Director Dashboard containing: (a) Category Summary Bullets, (b) Priority Flagged Metrics Table with Status-Agreement check, and (c) Owner Action Matrix.
+
+Controls: Use only values present in the attached Institute_KPIs.xlsx file. Do not invent metrics, targets, or owners. Explicitly mark any missing or ambiguous fields for human verification.</pre>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm">
+    <h2 class="text-lg font-bold text-slate-900 mt-0 mb-4">Interactive Complete Combined 5-Part Prompt Builder</h2>
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+      <div class="lg:col-span-5 space-y-3.5">
+        <div>
+          <label for="b-role" class="block text-xs font-bold uppercase text-slate-700 mb-1">1. Role</label>
+          <select id="b-role" class="w-full px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm">
+            <option value="Act as an Academic Strategy & Institutional Analytics Advisor supporting the College Director.">Director's Strategy &amp; Analytics Advisor</option>
+            <option value="Act as an Examination Quality & Compliance Analyst supporting the Controller of Examinations.">Controller of Examinations Analyst</option>
+            <option value="Act as a Senior OBE Curriculum & Pedagogy Specialist supporting a Professor / Associate Professor.">OBE Curriculum &amp; Faculty Advisor</option>
+            <option value="Act as a Rigorous Peer Reviewer & Research Methodologist evaluating academic scholarship.">Research Methodologist &amp; Peer Reviewer</option>
+          </select>
+        </div>
+        <div>
+          <label for="b-file" class="block text-xs font-bold uppercase text-slate-700 mb-1">2. Context &mdash; Attached File</label>
+          <select id="b-file" class="w-full px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm">
+            <option value="Split_Data_Files/Institute_KPIs.xlsx (43 monthly KPI rows across Category, Target, Benchmark, Status, Owner, Priority)">Institute_KPIs.xlsx (43 KPI rows)</option>
+            <option value="Split_Data_Files/Grievance_Log.xlsx (40 anonymised grievance records with Status, Days Open, Target Resolution Days, Responsible Office)">Grievance_Log.xlsx (40 grievances)</option>
+            <option value="Split_Data_Files/Exam_Results.xlsx (34 section-wise result rows with Pass % left blank to compute)">Exam_Results.xlsx (34 result rows)</option>
+            <option value="Split_Data_Files/Faculty_Workload.xlsx (50 faculty rows with Total Hrs/Week left blank to compute)">Faculty_Workload.xlsx (50 faculty rows)</option>
+          </select>
+        </div>
+        <div>
+          <label for="b-audience" class="block text-xs font-bold uppercase text-slate-700 mb-1">Context &mdash; Audience &amp; Cycle</label>
+          <input type="text" id="b-audience" value="Monthly Leadership Review Committee (internal governance)" class="w-full px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm">
+        </div>
+        <div>
+          <label class="block text-xs font-bold uppercase text-slate-700 mb-1.5">3. Task Components (Toggle)</label>
+          <div class="flex flex-wrap gap-2" id="b-tasks">
+            <label class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-xs font-medium cursor-pointer"><input type="checkbox" class="accent-blue-700" value="Summarise key patterns grouped by category or department." checked> Summarise by group</label>
+            <label class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-xs font-medium cursor-pointer"><input type="checkbox" class="accent-blue-700" value="Compute any blank derived columns explicitly and show formulas used." checked> Compute blank columns</label>
+            <label class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-xs font-medium cursor-pointer"><input type="checkbox" class="accent-blue-700" value="Independently flag anomalies/thresholds and cross-check against any pre-filled Status column." checked> Cross-check Status flags</label>
+            <label class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-xs font-medium cursor-pointer"><input type="checkbox" class="accent-blue-700" value="Propose one concrete action and responsible owner role per flagged item." checked> Action + Owner matrix</label>
+          </div>
+        </div>
+        <div>
+          <label for="b-format" class="block text-xs font-bold uppercase text-slate-700 mb-1">4. Output Format</label>
+          <select id="b-format" class="w-full px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm">
+            <option value="One-page reusable executive dashboard: (1) 5-7 summary bullets, (2) Priority Flagged Table, (3) Action Plan with Owners.">One-page Dashboard + Action Table</option>
+            <option value="Structured Markdown table with exact column headers, followed by a concise 3-bullet committee note.">Structured Table + Committee Note</option>
+            <option value="Formal institutional memo with numbered findings, risk table, and a blank human sign-off block.">Formal Memo + Sign-off Block</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-bold uppercase text-slate-700 mb-1.5">5. Controls (Toggle Guardrails)</label>
+          <div class="flex flex-wrap gap-2" id="b-controls">
+            <label class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-xs font-medium cursor-pointer"><input type="checkbox" class="accent-blue-700" value="Use only values present in the attached file; never invent numbers, dates, or citations." checked> Zero invented facts</label>
+            <label class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-xs font-medium cursor-pointer"><input type="checkbox" class="accent-blue-700" value="Treat all anomalies as flags for human committee verification, never final verdicts." checked> Flag for human review</label>
+            <label class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-xs font-medium cursor-pointer"><input type="checkbox" class="accent-blue-700" value="Explicitly list any missing values, ties, or ambiguous cells." checked> Report missing/ambiguous data</label>
+          </div>
+        </div>
+      </div>
+      <div class="lg:col-span-7">
+        <div class="bg-slate-900 text-slate-100 rounded-xl overflow-hidden border border-slate-800 shadow-lg">
+          <div class="flex justify-between items-center px-4 py-2.5 bg-slate-800/90 text-slate-300 text-xs font-semibold"><span>Live Combined 5-Part Prompt</span><button class="code-copy-btn px-3 py-1 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold cursor-pointer" data-copy-target="builder-output">Copy Prompt</button></div>
+          <pre class="p-4 font-mono text-xs sm:text-[13px] leading-relaxed whitespace-pre-wrap break-words m-0" id="builder-output"></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<div class="toast" id="toast">Copied!</div>
+
+<script>
+(function () {
+  'use strict';
+
+  function readUint16LE(b, o) { return b[o] | (b[o + 1] << 8); }
+  function readUint32LE(b, o) { return (b[o] | (b[o + 1] << 8) | (b[o + 2] << 16) | (b[o + 3] << 24)) >>> 0; }
+
+  function inflateRawFallback(src) {
+    let pos = 0, bitBuf = 0, bitCnt = 0;
+    function needBits(n) { while (bitCnt < n) { if (pos >= src.length) throw new Error('Unexpected EOF'); bitBuf |= src[pos++] << bitCnt; bitCnt += 8; } }
+    function readBits(n) { needBits(n); const v = bitBuf & ((1 << n) - 1); bitBuf >>>= n; bitCnt -= n; return v; }
+    function alignByte() { bitBuf = 0; bitCnt = 0; }
+    function buildTree(lengths) {
+      let maxLen = 0;
+      for (let i = 0; i < lengths.length; i++) if (lengths[i] > maxLen) maxLen = lengths[i];
+      if (maxLen === 0) return { table: new Int32Array(0), maxBits: 0 };
+      const count = new Int32Array(maxLen + 1);
+      for (let i = 0; i < lengths.length; i++) if (lengths[i]) count[lengths[i]]++;
+      const nextCode = new Int32Array(maxLen + 1);
+      let code = 0;
+      for (let bits = 1; bits <= maxLen; bits++) { code = (code + count[bits - 1]) << 1; nextCode[bits] = code; }
+      const size = 1 << maxLen, table = new Int32Array(size).fill(-1);
+      for (let sym = 0; sym < lengths.length; sym++) {
+        const len = lengths[sym]; if (!len) continue;
+        const c = nextCode[len]++;
+        let rev = 0;
+        for (let b = 0; b < len; b++) if ((c >>> (len - 1 - b)) & 1) rev |= (1 << b);
+        const packed = (sym << 5) | len, step = 1 << len;
+        for (let idx = rev; idx < size; idx += step) table[idx] = packed;
+      }
+      return { table, maxBits: maxLen };
+    }
+    function decodeSym(tree) {
+      needBits(tree.maxBits || 1);
+      const entry = tree.table[bitBuf & ((1 << tree.maxBits) - 1)];
+      if (entry < 0) throw new Error('Invalid Huffman code');
+      const len = entry & 31; bitBuf >>>= len; bitCnt -= len; return entry >>> 5;
+    }
+    const fixedLitLen = new Int32Array(288);
+    for (let i = 0; i <= 143; i++) fixedLitLen[i] = 8;
+    for (let i = 144; i <= 255; i++) fixedLitLen[i] = 9;
+    for (let i = 256; i <= 279; i++) fixedLitLen[i] = 7;
+    for (let i = 280; i <= 287; i++) fixedLitLen[i] = 8;
+    const fixedLitTree = buildTree(fixedLitLen), fixedDistTree = buildTree(new Int32Array(32).fill(5));
+    const lenBase = [3,4,5,6,7,8,9,10,11,13,15,17,19,23,27,31,35,43,51,59,67,83,99,115,131,163,195,227,258];
+    const lenExtra = [0,0,0,0,0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4,5,5,5,5,0];
+    const distBase = [1,2,3,4,5,7,9,13,17,25,33,49,65,97,129,193,257,385,513,769,1025,1537,2049,3073,4097,6145,8193,12289,16385,24577];
+    const distExtra = [0,0,0,0,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13];
+    const clOrder = [16,17,18,0,8,7,9,6,10,5,11,4,12,3,13,2,14,1,15];
+    const out = [];
+    let bfinal = 0;
+    do {
+      bfinal = readBits(1);
+      const btype = readBits(2);
+      if (btype === 0) {
+        alignByte();
+        const len = src[pos] | (src[pos + 1] << 8), nlen = src[pos + 2] | (src[pos + 3] << 8);
+        pos += 4;
+        if (((len ^ 0xffff) & 0xffff) !== nlen) throw new Error('Invalid block');
+        for (let i = 0; i < len; i++) out.push(src[pos++]);
+      } else if (btype === 1 || btype === 2) {
+        let litTree, distTree;
+        if (btype === 1) { litTree = fixedLitTree; distTree = fixedDistTree; }
+        else {
+          const hlit = readBits(5) + 257, hdist = readBits(5) + 1, hclen = readBits(4) + 4;
+          const clLens = new Int32Array(19);
+          for (let i = 0; i < hclen; i++) clLens[clOrder[i]] = readBits(3);
+          const clTree = buildTree(clLens), allLens = new Int32Array(hlit + hdist);
+          let idx = 0;
+          while (idx < hlit + hdist) {
+            const sym = decodeSym(clTree);
+            if (sym < 16) allLens[idx++] = sym;
+            else if (sym === 16) { const rep = 3 + readBits(2), prev = idx > 0 ? allLens[idx - 1] : 0; for (let r = 0; r < rep; r++) allLens[idx++] = prev; }
+            else if (sym === 17) { const rep = 3 + readBits(3); for (let r = 0; r < rep; r++) allLens[idx++] = 0; }
+            else { const rep = 11 + readBits(7); for (let r = 0; r < rep; r++) allLens[idx++] = 0; }
+          }
+          litTree = buildTree(allLens.subarray(0, hlit));
+          distTree = buildTree(allLens.subarray(hlit));
+        }
+        while (true) {
+          const sym = decodeSym(litTree);
+          if (sym < 256) out.push(sym);
+          else if (sym === 256) break;
+          else {
+            const li = sym - 257, length = lenBase[li] + (lenExtra[li] ? readBits(lenExtra[li]) : 0);
+            const di = decodeSym(distTree), dist = distBase[di] + (distExtra[di] ? readBits(distExtra[di]) : 0);
+            for (let i = 0; i < length; i++) out.push(out[out.length - dist]);
+          }
+        }
+      } else throw new Error('Reserved BTYPE');
+    } while (!bfinal);
+    return new Uint8Array(out);
+  }
+
+  async function inflateRaw(u8) {
+    if (typeof DecompressionStream !== 'undefined') {
+      try {
+        const ds = new DecompressionStream('deflate-raw');
+        const w = ds.writable.getWriter(); w.write(u8); w.close();
+        return new Uint8Array(await new Response(ds.readable).arrayBuffer());
+      } catch (_) { return inflateRawFallback(u8); }
+    }
+    return inflateRawFallback(u8);
+  }
+
+  async function unzipEntries(arrayBuffer) {
+    const bytes = new Uint8Array(arrayBuffer);
+    let eocd = -1;
+    for (let i = bytes.length - 22; i >= Math.max(0, bytes.length - 65557); i--) {
+      if (bytes[i] === 0x50 && bytes[i + 1] === 0x4b && bytes[i + 2] === 0x05 && bytes[i + 3] === 0x06) { eocd = i; break; }
+    }
+    if (eocd < 0) throw new Error('Invalid XLSX/ZIP file');
+    const cdCount = readUint16LE(bytes, eocd + 10), cdOffset = readUint32LE(bytes, eocd + 16);
+    const dec = new TextDecoder('utf-8'), files = {};
+    let p = cdOffset;
+    for (let i = 0; i < cdCount; i++) {
+      if (readUint32LE(bytes, p) !== 0x02014b50) break;
+      const method = readUint16LE(bytes, p + 10), compSize = readUint32LE(bytes, p + 20);
+      const nameLen = readUint16LE(bytes, p + 28), extraLen = readUint16LE(bytes, p + 30), commentLen = readUint16LE(bytes, p + 32);
+      const localHdrOff = readUint32LE(bytes, p + 42);
+      const name = dec.decode(bytes.subarray(p + 46, p + 46 + nameLen));
+      p += 46 + nameLen + extraLen + commentLen;
+      if (name.endsWith('/')) continue;
+      const lNameLen = readUint16LE(bytes, localHdrOff + 26), lExtraLen = readUint16LE(bytes, localHdrOff + 28);
+      const dataStart = localHdrOff + 30 + lNameLen + lExtraLen;
+      const compSlice = bytes.subarray(dataStart, dataStart + compSize);
+      files[name] = method === 0 ? compSlice : await inflateRaw(compSlice);
+    }
+    return files;
+  }
+
+  function decodeXmlEntities(str) {
+    if (!str || str.indexOf('&') === -1) return str || '';
+    return str.replace(/&(#x[0-9a-fA-F]+|#[0-9]+|amp|lt|gt|quot|apos);/g, (_, ent) => {
+      if (ent === 'amp') return '&'; if (ent === 'lt') return '<'; if (ent === 'gt') return '>';
+      if (ent === 'quot') return '"'; if (ent === 'apos') return "'";
+      if (ent.startsWith('#x')) return String.fromCodePoint(parseInt(ent.slice(2), 16));
+      if (ent.startsWith('#')) return String.fromCodePoint(parseInt(ent.slice(1), 10));
+      return _;
+    });
+  }
+  function parseAttrs(s) {
+    const a = {}, re = /([A-Za-z0-9_:-]+)\s*=\s*"([^"]*)"/g; let m;
+    while ((m = re.exec(s)) !== null) a[m[1]] = decodeXmlEntities(m[2]);
+    return a;
+  }
+  function colToIndex(letters) {
+    let idx = 0; for (let i = 0; i < letters.length; i++) idx = idx * 26 + (letters.charCodeAt(i) - 64); return idx - 1;
+  }
+  function cleanNumericString(raw) {
+    if (raw === '' || raw === null || raw === undefined) return '';
+    const num = Number(raw); if (!isFinite(num)) return raw;
+    return Number.isInteger(num) ? String(num) : String(Number(num.toPrecision(12)));
+  }
+  function excelSerialToIsoDate(serial) {
+    const num = Number(serial); if (!isFinite(num) || num <= 0) return String(serial);
+    const d = new Date(Date.UTC(1899, 11, 30) + Math.round(num * 86400000));
+    return d.getUTCFullYear() + '-' + String(d.getUTCMonth() + 1).padStart(2, '0') + '-' + String(d.getUTCDate()).padStart(2, '0');
+  }
+  function parseStylesDateFlags(stylesXml) {
+    const xfIsDate = []; if (!stylesXml) return xfIsDate;
+    const customFmts = {}; let m;
+    const numFmtRe = /<numFmt\b([^>]*)\/?>/g;
+    while ((m = numFmtRe.exec(stylesXml)) !== null) { const a = parseAttrs(m[1]); if (a.numFmtId) customFmts[Number(a.numFmtId)] = a.formatCode || ''; }
+    const cx = stylesXml.match(/<cellXfs\b[^>]*>([\s\S]*?)<\/cellXfs>/);
+    if (cx) {
+      const xfRe = /<xf\b([^>]*)/g;
+      while ((m = xfRe.exec(cx[1])) !== null) {
+        const a = parseAttrs(m[1]), id = Number(a.numFmtId || 0);
+        const builtin = (id >= 14 && id <= 22) || (id >= 45 && id <= 47);
+        const code = (customFmts[id] || '').replace(/\[[^\]]*\]/g, '').replace(/"[^"]*"/g, '').toLowerCase();
+        xfIsDate.push(builtin || /[yd]/.test(code));
+      }
+    }
+    return xfIsDate;
+  }
+  function extractTextRuns(xml) {
+    let out = '', m; const tRe = /<(?:\w+:)?t(?:\s[^>]*)?>([\s\S]*?)<\/(?:\w+:)?t>/g;
+    while ((m = tRe.exec(xml)) !== null) out += decodeXmlEntities(m[1]);
+    return out;
+  }
+  async function parseXlsx(arrayBuffer) {
+    const entries = await unzipEntries(arrayBuffer), dec = new TextDecoder('utf-8'), shared = [];
+    if (entries['xl/sharedStrings.xml']) {
+      const ssXml = dec.decode(entries['xl/sharedStrings.xml']), siRe = /<si\b[^>]*>([\s\S]*?)<\/si>/g; let m;
+      while ((m = siRe.exec(ssXml)) !== null) shared.push(extractTextRuns(m[1]));
+    }
+    const xfIsDate = entries['xl/styles.xml'] ? parseStylesDateFlags(dec.decode(entries['xl/styles.xml'])) : [];
+    const relMap = {};
+    if (entries['xl/_rels/workbook.xml.rels']) {
+      const relXml = dec.decode(entries['xl/_rels/workbook.xml.rels']), relRe = /<Relationship\b([^>]*)\/?>/g; let m;
+      while ((m = relRe.exec(relXml)) !== null) {
+        const a = parseAttrs(m[1]);
+        if (a.Id && a.Target) { let t = a.Target.replace(/^\/+/, ''); if (!t.startsWith('xl/')) t = 'xl/' + t; relMap[a.Id] = t; }
+      }
+    }
+    const wbXml = dec.decode(entries['xl/workbook.xml']), sheetDefs = [], shRe = /<sheet\b([^>]*)\/?>/g; let sm;
+    while ((sm = shRe.exec(wbXml)) !== null) {
+      const a = parseAttrs(sm[1]), target = relMap[a['r:id'] || a.id];
+      if (a.name && target && entries[target]) sheetDefs.push({ name: a.name, path: target });
+    }
+    const sheets = [];
+    for (const def of sheetDefs) {
+      const sXml = dec.decode(entries[def.path]), allRows = [], rowRe = /<row\b[^>]*>([\s\S]*?)<\/row>/g; let rm;
+      while ((rm = rowRe.exec(sXml)) !== null) {
+        const rowMap = {}; let maxCol = -1;
+        const cellRe = /<c\b([^>]*?)(?:\/>|>([\s\S]*?)<\/c>)/g; let cm;
+        while ((cm = cellRe.exec(rm[1])) !== null) {
+          const a = parseAttrs(cm[1]), body = cm[2] || '';
+          const colLetters = (a.r || '').replace(/[^A-Za-z]/g, '').toUpperCase();
+          const cIdx = colLetters ? colToIndex(colLetters) : (maxCol + 1);
+          if (cIdx > maxCol) maxCol = cIdx;
+          const t = a.t || ''; let val = '';
+          if (t === 's') { const vm = body.match(/<v\b[^>]*>([\s\S]*?)<\/v>/); if (vm) val = shared[Number(vm[1])] ?? ''; }
+          else if (t === 'inlineStr') val = extractTextRuns(body);
+          else if (t === 'str' || t === 'e') { const vm = body.match(/<v\b[^>]*>([\s\S]*?)<\/v>/); val = vm ? decodeXmlEntities(vm[1]) : ''; }
+          else if (t === 'b') { const vm = body.match(/<v\b[^>]*>([\s\S]*?)<\/v>/); val = vm && vm[1] === '1' ? 'TRUE' : 'FALSE'; }
+          else {
+            const vm = body.match(/<v\b[^>]*>([\s\S]*?)<\/v>/);
+            if (vm) {
+              const sIdx = a.s !== undefined ? Number(a.s) : -1;
+              val = (sIdx >= 0 && xfIsDate[sIdx] && Number(vm[1]) > 20000 && Number(vm[1]) < 80000) ? excelSerialToIsoDate(vm[1]) : cleanNumericString(vm[1]);
+            }
+          }
+          rowMap[cIdx] = val;
+        }
+        if (maxCol >= 0) {
+          const arr = []; for (let c = 0; c <= maxCol; c++) arr.push(rowMap[c] !== undefined ? rowMap[c] : '');
+          if (arr.some(v => String(v).trim() !== '')) allRows.push(arr);
+        }
+      }
+      const headers = allRows.length ? allRows[0] : [], dataRows = allRows.length > 1 ? allRows.slice(1) : [];
+      sheets.push({ name: def.name, headers, rows: dataRows, totalDataRows: dataRows.length });
+    }
+    return { sheets };
+  }
+  function parseCsv(text) {
+    let s = String(text || ''); if (s.charCodeAt(0) === 0xFEFF) s = s.slice(1);
+    const rows = []; let row = [], field = '', inQuotes = false;
+    for (let i = 0; i < s.length; i++) {
+      const ch = s[i];
+      if (inQuotes) { if (ch === '"') { if (s[i + 1] === '"') { field += '"'; i++; } else inQuotes = false; } else field += ch; }
+      else {
+        if (ch === '"') inQuotes = true;
+        else if (ch === ',') { row.push(field); field = ''; }
+        else if (ch === '\r' || ch === '\n') { if (ch === '\r' && s[i + 1] === '\n') i++; row.push(field); if (row.some(v => v.trim() !== '')) rows.push(row); row = []; field = ''; }
+        else field += ch;
+      }
+    }
+    if (field.length > 0 || row.length > 0) { row.push(field); if (row.some(v => v.trim() !== '')) rows.push(row); }
+    const headers = rows.length ? rows[0] : [], dataRows = rows.length > 1 ? rows.slice(1) : [];
+    return { sheets: [{ name: 'CSV Data', headers, rows: dataRows, totalDataRows: dataRows.length }] };
+  }
+
+
+
+  function escHtml(s) {
+    return String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+  function renderPreview(container, parsed, sourceLabel) {
+    container.innerHTML = parsed.sheets.map(sheet => {
+      const cap = Math.min(10, sheet.rows.length);
+      const previewRows = sheet.rows.slice(0, 10);
+      const headers = sheet.headers;
+      return `<div class="mt-3 border border-slate-200 rounded-xl bg-white overflow-hidden shadow-sm animate-fadeSlide">
+        <div class="flex flex-wrap justify-between items-center gap-2 px-3.5 py-2 bg-blue-50/90 border-b border-blue-200 text-xs font-semibold text-blue-800">
+          <span>${escHtml(sourceLabel)} &mdash; Sheet: ${escHtml(sheet.name)}</span>
+          <span>Showing ${cap} of ${sheet.totalDataRows} data rows (${headers.length} columns)</span>
+        </div>
+        <div class="overflow-x-auto max-w-full"><table class="w-full border-collapse">
+          <thead><tr>${headers.map(h => '<th class="px-3 py-2 bg-slate-100 text-left font-bold text-slate-800 border-b border-r border-slate-200 whitespace-nowrap text-xs">' + escHtml(h) + '</th>').join('')}</tr></thead>
+          <tbody>${previewRows.map((r, ri) => '<tr class="' + (ri % 2 === 1 ? 'bg-slate-50/60' : 'bg-white') + '">' + headers.map((_, i) => '<td class="px-3 py-1.5 border-b border-r border-slate-200 text-slate-700 align-top max-w-[260px] break-words text-xs">' + escHtml(r[i] ?? '') + '</td>').join('') + '</tr>').join('')}</tbody>
+        </table></div>
+      </div>`;
+    }).join('');
+  }
+
+  const previewEl = document.getElementById('standalone-preview');
+  document.getElementById('standalone-preview-btn').addEventListener('click', async () => {
+    if (previewEl.dataset.open === 'true') { previewEl.innerHTML = ''; previewEl.dataset.open = 'false'; return; }
+    previewEl.dataset.open = 'true';
+    previewEl.innerHTML = '<div class="mt-3 border border-slate-200 rounded-xl bg-white p-3 text-xs font-semibold text-blue-700 animate-pulse">Loading Split_Data_Files/Institute_KPIs.xlsx...</div>';
+    try {
+      const resp = await fetch('Split_Data_Files/Institute_KPIs.xlsx');
+      if (!resp.ok) throw new Error('HTTP ' + resp.status);
+      renderPreview(previewEl, await parseXlsx(await resp.arrayBuffer()), 'Split_Data_Files/Institute_KPIs.xlsx');
+    } catch (err) {
+      previewEl.innerHTML = `<div class="mt-3 border border-amber-200 rounded-xl bg-white overflow-hidden animate-fadeSlide">
+        <div class="px-3.5 py-2 bg-amber-50 text-amber-800 text-xs font-semibold">Offline file:// Fetch Blocked (${escHtml(err.message)})</div>
+        <div class="p-3 text-xs text-slate-600">Click <strong>Download Institute_KPIs.xlsx</strong> then choose it with <strong>Upload .xlsx / .csv</strong> to parse and preview the first 10 rows offline in-browser.</div>
+      </div>`;
+    }
+  });
+  document.getElementById('standalone-upload').addEventListener('change', async (e) => {
+    const f = e.target.files[0]; if (!f) return;
+    previewEl.dataset.open = 'true';
+    try {
+      const parsed = f.name.toLowerCase().endsWith('.csv') ? parseCsv(await f.text()) : await parseXlsx(await f.arrayBuffer());
+      renderPreview(previewEl, parsed, 'Uploaded: ' + f.name);
+    } catch (err) {
+      previewEl.innerHTML = '<div class="mt-3 border border-red-200 rounded-xl bg-red-50 p-3 text-xs font-semibold text-red-700">Parse error: ' + escHtml(err.message) + '</div>';
+    }
+  });
+
+  let toastTimer = null;
+  function showToast(msg) {
+    const el = document.getElementById('toast'); el.textContent = msg || 'Copied!';
+    el.classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(() => el.classList.remove('show'), 2200);
+  }
+  document.addEventListener('click', async (e) => {
+    const btn = e.target.closest('[data-copy-target]'); if (!btn) return;
+    const t = document.getElementById(btn.getAttribute('data-copy-target')); if (!t) return;
+    try { await navigator.clipboard.writeText(t.textContent); showToast('Copied!'); } catch (_) { showToast('Copy failed.'); }
+  });
+
+  const ANATOMY_INFO = {
+    role: { title: '1. Role — Define Decision Perspective & Expertise', why: 'Sets domain vocabulary, analytical rigour, and governance stance.', example: 'Role: Act as an Academic Strategy & Institutional Analytics Advisor supporting a College Director.' },
+    context: { title: '2. Context — Point to Attached File & Audience', why: 'Anchors AI to your attached .xlsx/.docx workbook — never paste raw data rows inside prompts.', example: 'Context: Attached Split_Data_Files/Institute_KPIs.xlsx (43 KPI rows across Admissions, Academic, Research).' },
+    task: { title: '3. Task — Numbered Analytical Steps', why: 'Separates summary, independent threshold checks, status cross-checks, and action proposals.', example: 'Task: 1) Summarise by Category; 2) Flag >10% gaps & check Status; 3) Propose actions.' },
+    format: { title: '4. Output Format — Specify Reusable Structure', why: 'Produces ready-to-use tables and dashboards instead of unstructured prose.', example: 'Output Format: One-page Director Dashboard with Category Bullets, Flagged Table, and Owner Matrix.' },
+    controls: { title: '5. Controls — Anti-Hallucination Guardrails', why: 'Prevents invented figures, missing-data guesses, and autonomous verdicts.', example: 'Controls: Use only values from Institute_KPIs.xlsx; mark gaps for human verification.' }
+  };
+  function renderAnatomy(key) {
+    const info = ANATOMY_INFO[key];
+    document.querySelectorAll('.anatomy-btn').forEach(b => {
+      const active = b.dataset.part === key;
+      b.className = active
+        ? 'anatomy-btn active text-left p-3.5 rounded-xl border border-blue-600 bg-blue-50/70 ring-2 ring-blue-600/20 cursor-pointer'
+        : 'anatomy-btn text-left p-3.5 rounded-xl border border-slate-200 bg-slate-50/80 hover:border-blue-300 cursor-pointer';
+    });
+    document.getElementById('anatomy-detail').innerHTML = `<div class="animate-fadeSlide"><strong class="text-sm sm:text-base text-slate-900">${escHtml(info.title)}</strong><p class="mt-1.5 mb-2.5 text-sm text-slate-600">${escHtml(info.why)}</p><div class="font-mono text-xs sm:text-[13px] bg-white border border-slate-200 rounded-lg px-3.5 py-2.5 text-slate-800">${escHtml(info.example)}</div></div>`;
+  }
+  const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const anatomyStrip = document.getElementById('anatomy-strip');
+  const anatomyDot = document.getElementById('anatomy-dot');
+  const anatomyBtns = [...anatomyStrip.querySelectorAll('.anatomy-btn')];
+  let dotIndex = 0, dotTimer = null;
+
+  function positionAnatomyDot(btn) {
+    if (!anatomyDot || !btn) return;
+    anatomyDot.style.transform = `translate3d(${btn.offsetLeft + btn.offsetWidth - 18}px, ${btn.offsetTop + 10}px, 0)`;
+    anatomyDot.classList.add('dot-visible');
+  }
+  function startAnatomyDotLoop() {
+    if (prefersReducedMotion || dotTimer) return;
+    positionAnatomyDot(anatomyBtns[dotIndex]);
+    dotTimer = setInterval(() => {
+      dotIndex = (dotIndex + 1) % anatomyBtns.length;
+      positionAnatomyDot(anatomyBtns[dotIndex]);
+    }, 2200);
+  }
+  function stopAnatomyDotLoop() {
+    if (dotTimer) { clearInterval(dotTimer); dotTimer = null; }
+    if (anatomyDot) anatomyDot.classList.remove('dot-visible');
+  }
+
+  anatomyStrip.addEventListener('click', (e) => {
+    const btn = e.target.closest('.anatomy-btn'); if (btn) renderAnatomy(btn.dataset.part);
+  });
+  anatomyBtns.forEach((btn, idx) => {
+    btn.addEventListener('mouseenter', () => { stopAnatomyDotLoop(); dotIndex = idx; renderAnatomy(btn.dataset.part); });
+    btn.addEventListener('focus', () => { stopAnatomyDotLoop(); dotIndex = idx; renderAnatomy(btn.dataset.part); });
+  });
+  anatomyStrip.addEventListener('mouseleave', () => startAnatomyDotLoop());
+  renderAnatomy('role');
+  startAnatomyDotLoop();
+
+  function updateBuilder() {
+    const role = document.getElementById('b-role').value;
+    const file = document.getElementById('b-file').value;
+    const audience = document.getElementById('b-audience').value.trim() || 'Institutional Review Committee';
+    const tasks = [...document.querySelectorAll('#b-tasks input:checked')].map((c, i) => `${i + 1}) ${c.value}`);
+    const format = document.getElementById('b-format').value;
+    const controls = [...document.querySelectorAll('#b-controls input:checked')].map(c => `- ${c.value}`);
+    document.getElementById('builder-output').textContent = [
+      `Role: ${role}`, '',
+      `Context: I have attached ${file}. Audience: ${audience}.`, '',
+      `Task:\n${tasks.length ? tasks.join('\n') : '1) Provide a structured analysis of the attached file.'}`, '',
+      `Output Format: ${format}`, '',
+      `Controls:\n${controls.length ? controls.join('\n') : '- Rely strictly on the attached file.'}`
+    ].join('\n');
+  }
+  ['b-role', 'b-file', 'b-audience', 'b-format'].forEach(id => {
+    document.getElementById(id).addEventListener('input', updateBuilder);
+    document.getElementById(id).addEventListener('change', updateBuilder);
+  });
+  document.getElementById('b-tasks').addEventListener('change', updateBuilder);
+  document.getElementById('b-controls').addEventListener('change', updateBuilder);
+  updateBuilder();
+
+  // Motion System: Scroll shadow, 2px scroll progress, download shimmer+check, entrance + scroll reveal
+  (function initMotion() {
+    const headerEl = document.querySelector('header.site-header');
+    const progressEl = document.getElementById('scroll-progress-bar');
+    let ticking = false;
+    function onScroll() {
+      ticking = false;
+      const y = window.scrollY || window.pageYOffset || 0;
+      if (headerEl) headerEl.classList.toggle('header-scrolled', y > 8);
+      if (progressEl) {
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        progressEl.style.transform = `scaleX(${(max > 0 ? Math.min(1, Math.max(0, y / max)) : 0).toFixed(4)})`;
+      }
+    }
+    window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+    onScroll();
+
+    document.addEventListener('click', (e) => {
+      const btn = e.target.closest('.btn-download-primary');
+      if (!btn || btn.dataset.animBusy === '1') return;
+      btn.dataset.animBusy = '1';
+      const orig = btn.innerHTML;
+      const text = (btn.querySelector('span') ? btn.querySelector('span').textContent : btn.textContent).trim();
+      btn.classList.add('is-shimmering');
+      setTimeout(() => {
+        btn.classList.add('is-checked');
+        btn.innerHTML = `<svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>${escHtml(text)}</span>`;
+      }, 180);
+      setTimeout(() => { btn.classList.remove('is-checked', 'is-shimmering'); btn.innerHTML = orig; btn.dataset.animBusy = '0'; }, 1680);
+    });
+
+    document.addEventListener('click', (e) => {
+      const card = e.target.closest('.info-card');
+      if (!card || prefersReducedMotion) return;
+      card.classList.add('is-pressed');
+      setTimeout(() => card.classList.remove('is-pressed'), 120);
+    });
+
+    if (!prefersReducedMotion) {
+      const hero = document.querySelector('.hero-entrance');
+      const grSection = document.querySelector('.gr-section');
+      const grCards = [...document.querySelectorAll('.gr-card')];
+      const infoCards = [...document.querySelectorAll('.info-card')];
+      const startTs = performance.now();
+      if (hero) hero.classList.add('motion-pending');
+      if (grSection) grSection.classList.add('motion-pending');
+      grCards.forEach(c => c.classList.add('motion-pending'));
+      infoCards.forEach(c => c.classList.add('motion-pending'));
+
+      requestAnimationFrame(() => {
+        if (hero) { hero.classList.remove('motion-pending'); hero.classList.add('motion-run'); }
+        setTimeout(() => {
+          if (grSection) { grSection.classList.remove('motion-pending'); grSection.classList.add('motion-run'); }
+          grCards.forEach((c, i) => { c.style.animationDelay = `${i * 80}ms`; c.classList.remove('motion-pending'); c.classList.add('motion-run'); });
+        }, 300);
+      });
+
+      const obs = 'IntersectionObserver' in window ? new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (!entry.isIntersecting) return;
+          const el = entry.target;
+          if (el.dataset.revealed === '1') { obs.unobserve(el); return; }
+          el.dataset.revealed = '1';
+          const minDelay = Math.max(0, 620 - (performance.now() - startTs));
+          el.style.animationDelay = `${Math.round(minDelay + Number(el.dataset.infoIdx || 0) * 80)}ms`;
+          el.classList.remove('motion-pending');
+          el.classList.add('motion-run');
+          obs.unobserve(el);
+        });
+      }, { threshold: 0.12 }) : null;
+
+      infoCards.forEach((c, i) => {
+        c.dataset.infoIdx = String(i % 3);
+        if (obs) obs.observe(c); else { c.classList.remove('motion-pending'); c.classList.add('motion-run'); }
+      });
+    }
+  })();
+})();
+</script>
+<script id="magic-sky-parade-js">
+(function () {
+  'use strict';
+  const header = document.getElementById('magic-sky-header');
+  if (!header) return;
+
+  const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let paused = prefersReduced;
+  let webbyTimer = null;
+  let webbySteps = [];
+
+  // Sequential pop-up on page load
+  const lulu = document.getElementById('msp-lulu');
+  const milo = document.getElementById('msp-milo');
+  const balloons = [...document.querySelectorAll('.msp-balloon')];
+  if (!prefersReduced) {
+    setTimeout(() => lulu && lulu.classList.add('msp-popped'), 60);
+    setTimeout(() => milo && milo.classList.add('msp-popped'), 150);
+    balloons.forEach((b, i) => setTimeout(() => b.classList.add('msp-popped-in'), 240 + i * 85));
+  } else {
+    [lulu, milo].forEach(el => el && el.classList.add('msp-popped'));
+    balloons.forEach(b => b.classList.add('msp-popped-in'));
+  }
+
+  // Lulu click: jump with heart
+  if (lulu) {
+    lulu.addEventListener('click', () => {
+      lulu.classList.remove('is-jumping', 'show-heart');
+      void lulu.offsetWidth;
+      lulu.classList.add('is-jumping', 'show-heart');
+      setTimeout(() => lulu.classList.remove('is-jumping', 'show-heart'), 780);
+    });
+  }
+
+  // Milo click: happy jump
+  if (milo) {
+    milo.addEventListener('click', () => {
+      milo.classList.remove('is-jumping');
+      void milo.offsetWidth;
+      milo.classList.add('is-jumping');
+      setTimeout(() => milo.classList.remove('is-jumping'), 550);
+    });
+  }
+
+  // Logo click: 12-star confetti burst
+  const logoBtn = document.getElementById('msp-logo-btn');
+  const burstHost = document.getElementById('msp-star-burst');
+  if (logoBtn && burstHost) {
+    const colors = ['#ef4444', '#facc15', '#34d399', '#a855f7', '#38bdf8', '#f97316'];
+    logoBtn.addEventListener('click', () => {
+      burstHost.innerHTML = '';
+      if (paused) return;
+      for (let i = 0; i < 12; i++) {
+        const angle = (Math.PI * 2 * i) / 12;
+        const dist = 30 + (i % 3) * 12;
+        const tx = Math.round(Math.cos(angle) * dist);
+        const ty = Math.round(Math.sin(angle) * dist);
+        const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+        s.setAttribute('viewBox', '0 0 20 20');
+        s.setAttribute('class', 'msp-burst-star');
+        s.style.setProperty('--tx', tx + 'px');
+        s.style.setProperty('--ty', ty + 'px');
+        s.innerHTML = '<polygon points="10,1 12.9,7 19.5,7.6 14.5,12 16,18.5 10,15 4,18.5 5.5,12 0.5,7.6 7.1,7" fill="' + colors[i % colors.length] + '"/>';
+        burstHost.appendChild(s);
+      }
+      setTimeout(() => { burstHost.innerHTML = ''; }, 750);
+    });
+  }
+
+  // Balloons click: pop with tiny confetti & float new balloon after 2 seconds
+  balloons.forEach(b => {
+    b.addEventListener('click', () => {
+      if (b.dataset.popping === '1') return;
+      b.dataset.popping = '1';
+      b.classList.add('is-popping');
+      const rect = b.getBoundingClientRect();
+      const hRect = header.getBoundingClientRect();
+      const cx = rect.left - hRect.left + rect.width / 2;
+      const cy = rect.top - hRect.top + rect.height / 3;
+      const color = b.dataset.color || '#facc15';
+      const popContainer = document.createElement('span');
+      popContainer.style.cssText = 'position:absolute;left:' + cx + 'px;top:' + cy + 'px;pointer-events:none;z-index:25;';
+      for (let i = 0; i < 6; i++) {
+        const a = (Math.PI * 2 * i) / 6;
+        const dot = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+        dot.setAttribute('viewBox', '0 0 12 12');
+        dot.setAttribute('class', 'msp-burst-star');
+        dot.style.width = '10px';
+        dot.style.height = '10px';
+        dot.style.setProperty('--tx', Math.round(Math.cos(a) * 24) + 'px');
+        dot.style.setProperty('--ty', Math.round(Math.sin(a) * 20) + 'px');
+        dot.innerHTML = '<circle cx="6" cy="6" r="5" fill="' + color + '"/>';
+        popContainer.appendChild(dot);
+      }
+      header.appendChild(popContainer);
+      setTimeout(() => popContainer.remove(), 700);
+      setTimeout(() => {
+        b.classList.remove('is-popping');
+        b.classList.add('is-hidden');
+      }, 300);
+      setTimeout(() => {
+        b.classList.remove('is-hidden');
+        b.classList.add('is-respawning');
+        setTimeout(() => {
+          b.classList.remove('is-respawning');
+          b.dataset.popping = '0';
+        }, 660);
+      }, 2300);
+    });
+  });
+
+  // Nav buttons active toggle
+  const navBtns = [...document.querySelectorAll('.msp-nav-btn')];
+  navBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      navBtns.forEach(x => { x.classList.remove('is-active'); x.removeAttribute('aria-current'); });
+      btn.classList.add('is-active');
+      btn.setAttribute('aria-current', 'page');
+    });
+  });
+
+  // Webby the Spider Hero: swings in every 8 seconds, lands, waves + thumbs up, swings away
+  const webby = document.getElementById('msp-webby');
+  function clearWebbyTimers() {
+    webbySteps.forEach(t => clearTimeout(t));
+    webbySteps = [];
+  }
+  function runWebbyCycle() {
+    if (!webby || paused || prefersReduced) return;
+    clearWebbyTimers();
+    webby.classList.remove('is-swing-in', 'is-posing', 'is-swing-out');
+    void webby.offsetWidth;
+    webby.classList.add('is-swing-in');
+    webbySteps.push(setTimeout(() => {
+      if (paused) return;
+      webby.classList.remove('is-swing-in');
+      webby.classList.add('is-posing');
+    }, 750));
+    webbySteps.push(setTimeout(() => {
+      if (paused) return;
+      webby.classList.remove('is-posing');
+      webby.classList.add('is-swing-out');
+    }, 3100));
+    webbySteps.push(setTimeout(() => {
+      webby.classList.remove('is-swing-out');
+    }, 3850));
+  }
+  function startWebbyLoop() {
+    if (prefersReduced || paused) return;
+    if (webbyTimer) clearInterval(webbyTimer);
+    webbySteps.push(setTimeout(runWebbyCycle, 1100));
+    webbyTimer = setInterval(runWebbyCycle, 8000);
+  }
+  function stopWebbyLoop() {
+    if (webbyTimer) { clearInterval(webbyTimer); webbyTimer = null; }
+    clearWebbyTimers();
+    if (webby) webby.classList.remove('is-swing-in', 'is-posing', 'is-swing-out');
+  }
+  startWebbyLoop();
+
+  // Moon pause button stops/resumes all character animations
+  const pauseBtn = document.getElementById('msp-pause-btn');
+  if (pauseBtn) {
+    pauseBtn.addEventListener('click', () => {
+      paused = !paused;
+      header.classList.toggle('animations-paused', paused);
+      pauseBtn.classList.toggle('is-paused', paused);
+      pauseBtn.setAttribute('aria-pressed', String(paused));
+      pauseBtn.setAttribute('aria-label', paused ? 'Resume animations' : 'Pause animations');
+      if (paused) stopWebbyLoop();
+      else startWebbyLoop();
+    });
+  }
+})();
+</script>
+</body>
+</html>
